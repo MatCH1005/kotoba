@@ -75,7 +75,7 @@ final class ImmersionFeeds {
             ImmersionGuide.Material source) {
         HttpRequest request = HttpRequest.newBuilder(URI.create(source.feed()))
                 .timeout(Duration.ofSeconds(15))
-                .header("User-Agent", "Mozilla/5.0 (Japanese Flashcards)")
+                .header("User-Agent", "Mozilla/5.0 (Kotoba)")
                 .GET()
                 .build();
         return http.sendAsync(request, HttpResponse.BodyHandlers.ofString())

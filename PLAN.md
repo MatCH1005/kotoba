@@ -98,6 +98,7 @@ A desktop app for learning Japanese vocabulary, made for its owner, who is a beg
 - 2026-11-06: Traditional Chinese, done: N4 Lessons 6–10, so all 20 grammar lessons are in Chinese (1,081 lines). A test now checks every lesson, so a new or reworded English line fails until its Chinese is added to grammar_zh_TW.json. The owner confirmed it works.
 - 2026-11-18: Lesson progress bar, trial on N5 Lesson 1 only. A bar above the lesson fills as each part's heading scrolls into view and each check question is answered ("3 of 9 steps done" / 已完成 3 / 9 步); a finished lesson shows full. Not saved between visits. The owner confirmed it works; next is applying it to the other lessons.
 - 2026-11-18: Lesson progress bar on all 20 grammar lessons, after the N5 Lesson 1 trial. The owner confirmed it works.
+- 2027-01-01: The app is now called Kotoba (言葉, "words") in the window, menu, Info page, README, and installed program, in both languages. Earlier names were Japanese Flashcards and Japanese Study.
 
 ## Next
 
@@ -183,6 +184,8 @@ Making it work: buttons and fields need stable IDs so tests find them even after
 What it catches: pages that don't open or open the wrong thing, a broken Back, buttons wired to nothing, crashes partway through a flow, saving that only looks like it worked, and untranslated text on any page, all re-checked after every change. What it misses: looks and layout (cut-off or overlapping text passes unless someone views the screenshots); confusion, since the script always knows where to click; anything outside the app (YouTube, MyMemory, Claude, Windows text recognition), which tests would fake; and slowness on other computers. Tests that click by screen position or wait a fixed time fail at random, so they should find controls by ID and wait for what they expect. To check first: that TestFX works with this project's JavaFX and JUnit 6 versions.
 
 ## Decisions
+
+- **2027-01-01: Renaming the app to Kotoba kept the data folder's name.** Words and progress stay in `~/.japanese-flashcards`, so existing installs keep their data without a migration step.
 
 - **2026-10-25: Dark mode by named colors, not a second copy of the styles.** Every color in app.css now has a name (-surface, -text, -accent…) set once at the top; dark.css only gives those names dark values and is added or removed while the app runs. Copying the 1,000-line stylesheet for dark mode was the alternative, but then every later style change would have to be made twice. Settings has only light/dark for now; Claude chose to start there, and more choices can join it.
 

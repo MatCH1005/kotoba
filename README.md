@@ -1,6 +1,6 @@
-# Japanese Study
+# Kotoba
 
-Japanese Study is a Windows desktop app for beginners learning Japanese. You collect words into decks, practice them with flashcards and quizzes, and work through 20 short grammar lessons. It also has an offline dictionary, kana charts, basic translation, and links to real Japanese to read, watch, and listen to, and its menus and lessons are in English or Traditional Chinese.
+Kotoba (言葉, "words") is a Windows desktop app for beginners learning Japanese. You collect words into decks, practice them with flashcards and quizzes, and work through 20 short grammar lessons. It also has an offline dictionary, kana charts, basic translation, and links to real Japanese to read, watch, and listen to, and its menus and lessons are in English or Traditional Chinese.
 
 ![The Home page, with tiles for each page, decks with their progress, and words that need practice](docs/screenshot.png)
 
@@ -10,7 +10,7 @@ There is no ready-made download yet, so you build it once. You need Windows and 
 
 1. Download or clone this project and open PowerShell in its folder.
 2. Run `.\gradlew installDesktopApp`.
-3. Open **Japanese Flashcards**, the app's earlier name, from the new desktop shortcut.
+3. Open **Kotoba** from the new desktop shortcut.
 
 New to Japanese? Follow the **Next step** line on the Home page. To try importing words, use the files in `sample imports`.
 

@@ -90,7 +90,7 @@ final class PictureReader {
                 copy.setRGB(x, y, pixels.getArgb(x, y));
             }
         }
-        Path file = Files.createTempFile("japanese-flashcards-picture", ".png");
+        Path file = Files.createTempFile("kotoba-picture", ".png");
         file.toFile().deleteOnExit();
         ImageIO.write(copy, "png", file.toFile());
         return file;

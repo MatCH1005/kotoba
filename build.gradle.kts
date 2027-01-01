@@ -72,7 +72,7 @@ tasks.register<JavaExec>("buildDictionary") {
 
 // Packaging: turn the app into a Windows program with its own .exe, using the JDK's jpackage tool.
 
-val appName = "Japanese Flashcards"
+val appName = "Kotoba"
 val packagingDir = layout.buildDirectory.dir("packaging")
 val jdkHome = javaToolchains.launcherFor {
     languageVersion = JavaLanguageVersion.of(26)

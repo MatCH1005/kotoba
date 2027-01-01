@@ -1,1 +1,1 @@
-rootProject.name = "japanese-flashcards"
+rootProject.name = "kotoba"
