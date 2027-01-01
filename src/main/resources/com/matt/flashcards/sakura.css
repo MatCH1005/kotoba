@@ -1,0 +1,41 @@
+/*
+ * Sakura theme: loaded after app.css, it only changes the named colors, so every page follows.
+ * A soft cherry-blossom pink on warm white.
+ * Text, warnings, and right and wrong answers keep app.css's colors so they stay easy to read.
+ */
+.root {
+    -page: #faf5f6;
+    -base: #f4eaed;
+    -surface-sunken: #f6eef0;
+    -hover: #f8f0f2;
+    -pressed: #efe2e6;
+    -row-hover: #fbf4f6;
+    -tile-hover: #f5e3e9;
+    -sidebar-hover: #f1e4e8;
+    -tag-gray: #f5ecef;
+    -control-border: #e0cfd5;
+    -strong-border: #d2bcc4;
+    -border: #eedfe3;
+    -divider: #eee0e4;
+    -row-border: #f0e4e8;
+    -list-divider: #f2e8eb;
+    -menu-border: #e8d8de;
+    -track: #f0e2e7;
+    -accent: #b5677f;
+    -focus: #e0b3c1;
+    -primary: #b0607a;
+    -primary-hover: #9e536c;
+    -accent-text: #8f4560;
+    -accent-text-strong: #7d3a53;
+    -selected: #f8e8ee;
+    -selected-strong: #f3dce5;
+    -row-selected: #f8eaef;
+    -row-selected-edge: #c27b92;
+    -tag-blue: #f7e6ec;
+    -tag-blue-strong: #edd0da;
+    -tag-blue-text: #8a4a62;
+    -progress: #c07890;
+    -mastered: #9e5570;
+    -learning: #e2b5c3;
+    -chart: #e8c3cf;
+}

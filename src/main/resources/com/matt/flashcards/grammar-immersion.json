@@ -1,0 +1,55 @@
+[
+  {
+    "lesson": "n5-01",
+    "url": "https://www.erin.jpf.go.jp/en/",
+    "listenFor": "In the first episode, Erin introduces herself: listen for です at the end of her sentences, and か when someone asks her a question."
+  },
+  {
+    "lesson": "n5-02",
+    "url": "https://tadoku.org/japanese/en/free-books-en/",
+    "listenFor": "The level 0 books are one short sentence per page: look for は, が, を, and の in each one."
+  },
+  {
+    "lesson": "n5-05",
+    "url": "https://www3.nhk.or.jp/nhkworld/lesson/en/",
+    "listenFor": "The characters speak politely: listen for ます, ません, and ました at the end of their sentences."
+  },
+  {
+    "lesson": "n5-07",
+    "url": "https://www.youtube.com/watch?v=lAbInOKklN8",
+    "listenFor": "The title itself: 向いて is the て form of 向く (to face), joined to 歩こう: \"let's walk, facing up\"."
+  },
+  {
+    "lesson": "n5-08",
+    "url": "https://www.youtube.com/watch?v=VO7Tu_osmSA",
+    "listenFor": "Listen for 元気 (lively, well), a な adjective, in the chorus."
+  },
+  {
+    "lesson": "n4-04",
+    "url": "https://www.youtube.com/watch?v=VO7Tu_osmSA",
+    "listenFor": "Listen for 歩こう (let's walk), the volitional form of 歩く, sung again and again."
+  },
+  {
+    "lesson": "n4-05",
+    "url": "https://www.youtube.com/watch?v=SX_ViT4Ra7k",
+    "listenFor": "Listen for ならば, an \"if\" (なら and ば together), in the very first line."
+  },
+  {
+    "lesson": "n4-08",
+    "url": "https://www.youtube.com/watch?v=x8VYWazR5mE",
+    "listenFor": "Listen for ように (as if), the same よう as 〜ようだ, twice in the very first line."
+  },
+  {
+    "lesson": "n5-09",
+    "url": "https://www.youtube.com/watch?v=yPQxW0mWdXA",
+    "listenFor": "Listen for 〜たいです (I want to…), the grammar this short song from Shun is built on.",
+    "video": {
+      "name": "【N5】〜たいです / Learn Japanese with my music",
+      "type": "SONGS",
+      "level": "BEGINNER",
+      "description": "A short song from Japanese with Shun, about a minute long.",
+      "url": "https://www.youtube.com/watch?v=yPQxW0mWdXA",
+      "thumbnail": "https://i.ytimg.com/vi/yPQxW0mWdXA/hqdefault.jpg"
+    }
+  }
+]

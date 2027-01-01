@@ -1,0 +1,4 @@
+﻿寿司	すし	sushi
+ラーメン	ラーメン	ramen
+味噌汁	みそしる	miso soup
+天ぷら	てんぷら	tempura

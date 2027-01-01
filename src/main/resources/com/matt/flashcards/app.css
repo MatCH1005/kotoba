@@ -1,0 +1,1317 @@
+/*
+ * Colors: a muted slate blue as the one accent, soft grays, and a soft amber only for words that
+ * need attention. Buttons and fields are flat (no glossy gradients) so nothing looks plasticky.
+ */
+.root {
+    -surface: white;
+    -page: #f6f7f9;
+    -base: #eef0f3;
+    -surface-sunken: #f0f2f5;
+    -hover: #f3f5f8;
+    -pressed: #e8ebef;
+    -row-hover: #f6f8fb;
+    /* A hovered tile on Home or Immersion: a soft blue tint that stands out from both the white
+       tile and the light gray page. */
+    -tile-hover: #e8eef7;
+    -sidebar-hover: #e6e9ee;
+    -tag-gray: #eff1f4;
+    -control-border: #d4d8de;
+    -strong-border: #c3c8d0;
+    -border: #e2e5ea;
+    -divider: #e5e7eb;
+    -row-border: #e9ebef;
+    -list-divider: #eceef1;
+    -menu-border: #dcdfe4;
+    -track: #e3e6eb;
+    -text: #2b313a;
+    -text-2: #3b4250;
+    -text-3: #4b5260;
+    -text-faint: #6b7280;
+    -text-fainter: #8b93a0;
+    -accent: #5b7aa3;
+    -focus: #9db0c9;
+    -primary: #4f6d96;
+    -primary-hover: #45618a;
+    -accent-text: #3d5a80;
+    -accent-text-strong: #33507a;
+    -selected: #e9eef5;
+    -selected-strong: #e2e8f1;
+    -row-selected: #ebeff5;
+    -row-selected-edge: #6f8bb1;
+    -tag-blue: #e7edf5;
+    -tag-blue-strong: #d3ddea;
+    -tag-blue-text: #4d6687;
+    -progress: #5f7ea8;
+    -mastered: #4a6890;
+    -learning: #a3b6d1;
+    -chart: #b4c4da;
+    -struggling: #d6a86e;
+    -warn-bg: #f4e8d8;
+    -warn-text: #8b5e2b;
+    -warn-text-strong: #6e4a22;
+    -danger: #b0625a;
+    -danger-hover: #9f5750;
+    -error-text: #a9524a;
+    -wrong-text: #8e4038;
+    -wrong-bg: #f7e8e6;
+    -wrong-border: #d39d96;
+    -confirm-bg: #faf1ef;
+    -confirm-border: #ecd5d1;
+    -success-text: #3f7a52;
+    -right-bg: #e7f1e9;
+    -right-border: #8fb79b;
+    -right-text: #35673f;
+    -on-filled: white;
+    -button: white;
+
+    -fx-font-family: "Yu Gothic UI";
+    -fx-font-size: 15px;
+    -fx-background: -page;
+    -fx-base: -base;
+    -fx-accent: -accent;
+    -fx-focus-color: -focus;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ---------- Top bar and ☰ menu ---------- */
+
+.top-bar {
+    -fx-background-color: -surface;
+    -fx-border-color: transparent transparent -divider transparent;
+    -fx-padding: 8 12 8 12;
+}
+
+.button.menu-button-icon {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-size: 18px;
+    -fx-padding: 2 10 2 10;
+}
+
+.button.menu-button-icon:hover {
+    -fx-background-color: -surface-sunken;
+}
+
+.menu-scrim {
+    -fx-background-color: rgba(30, 36, 46, 0.18);
+}
+
+.nav-menu {
+    -fx-background-color: -surface;
+    -fx-padding: 16 12 16 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 18, 0, 3, 0);
+}
+
+.menu-title {
+    -fx-text-fill: -text-fainter;
+    -fx-font-size: 13px;
+    -fx-padding: 4 12 12 12;
+}
+
+.toggle-button.nav-item {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 8;
+    -fx-alignment: center-left;
+    -fx-padding: 9 12 9 12;
+    -fx-text-fill: -text;
+}
+
+.toggle-button.nav-item:hover {
+    -fx-background-color: -surface-sunken;
+}
+
+.toggle-button.nav-item:selected {
+    -fx-background-color: -selected;
+    -fx-text-fill: -accent-text;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Buttons, fields, and checkboxes: flat ---------- */
+
+.button,
+.toggle-button {
+    -fx-background-color: -button;
+    -fx-border-color: -control-border;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-text-fill: -text;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+
+.button:hover,
+.toggle-button:hover {
+    -fx-background-color: -hover;
+}
+
+.button:pressed {
+    -fx-background-color: -pressed;
+}
+
+.button:focused,
+.toggle-button:focused {
+    -fx-border-color: -focus;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+.button.primary {
+    -fx-background-color: -primary;
+    -fx-border-color: -primary;
+    -fx-text-fill: -on-filled;
+    -fx-font-weight: bold;
+}
+
+.button.primary:hover {
+    -fx-background-color: -primary-hover;
+}
+
+.button.danger {
+    -fx-background-color: -danger;
+    -fx-border-color: -danger;
+    -fx-text-fill: -on-filled;
+    -fx-font-weight: bold;
+}
+
+.button.danger:hover {
+    -fx-background-color: -danger-hover;
+}
+
+.toggle-button:selected {
+    -fx-background-color: -selected;
+    -fx-border-color: -focus;
+    -fx-text-fill: -accent-text;
+    -fx-font-weight: bold;
+}
+
+.text-field,
+.combo-box {
+    -fx-background-color: -surface;
+    -fx-border-color: -control-border;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-border-color: -focus;
+}
+
+.check-box > .box {
+    -fx-background-color: -surface;
+    -fx-border-color: -strong-border;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+
+.check-box:selected > .box > .mark {
+    -fx-background-color: -primary;
+}
+
+.list-view {
+    -fx-background-color: -border, -surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 6, 5;
+}
+
+.info-hint {
+    -fx-text-fill: -text-fainter;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+.info-hint:hover {
+    -fx-text-fill: -primary;
+}
+
+/* ---------- Deck list inside the Decks page ---------- */
+
+.sidebar {
+    -fx-background-color: -surface-sunken;
+    -fx-padding: 20 14 20 14;
+}
+
+.sidebar .list-view {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+}
+
+.sidebar .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 8 10 8 10;
+    -fx-background-radius: 8;
+}
+
+.sidebar .list-cell:filled:hover {
+    -fx-background-color: -sidebar-hover;
+}
+
+.sidebar .list-view .list-cell:filled:selected {
+    -fx-background: -selected-strong;
+    -fx-background-color: -selected-strong;
+}
+
+.sidebar .list-cell:filled:selected .label {
+    -fx-text-fill: -accent-text;
+}
+
+.deck-percent {
+    -fx-font-weight: bold;
+}
+
+/* ---------- Progress: one slate blue family, darker means better known ---------- */
+
+.deck-progress {
+    -fx-pref-height: 6px;
+}
+
+.deck-progress > .track {
+    -fx-background-color: -track;
+    -fx-background-insets: 0;
+    -fx-background-radius: 3;
+}
+
+.deck-progress > .bar {
+    -fx-background-color: -progress;
+    -fx-background-insets: 0;
+    -fx-background-radius: 3;
+    -fx-padding: 3px;
+}
+
+.breakdown-bar {
+    -fx-background-color: -track;
+    -fx-background-radius: 6;
+}
+
+.breakdown-mastered {
+    -fx-background-color: -mastered;
+}
+
+.breakdown-learning {
+    -fx-background-color: -learning;
+}
+
+.breakdown-struggling {
+    -fx-background-color: -struggling;
+}
+
+.breakdown-new {
+    -fx-background-color: -track;
+}
+
+/* Each word's label is a colored tag; only quizzes change it. */
+.label.mastery-label {
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 10;
+    -fx-min-width: 110px;
+    -fx-alignment: center;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.label.mastery-new {
+    -fx-background-color: -tag-gray;
+    -fx-text-fill: -text-faint;
+}
+
+.label.mastery-learning {
+    -fx-background-color: -tag-blue;
+    -fx-text-fill: -tag-blue-text;
+}
+
+.label.mastery-struggling {
+    -fx-background-color: -warn-bg;
+    -fx-text-fill: -warn-text;
+}
+
+.label.mastery-mastered {
+    -fx-background-color: -tag-blue-strong;
+    -fx-text-fill: -accent-text-strong;
+}
+
+/* ---------- Word lists (Decks and Dictionary) ---------- */
+
+/*
+ * Plain -surface rows with a thin divider, a faint hover, and a soft blue selection with a slate
+ * edge. Setting -fx-background (not just the color) keeps the text dark on the light selection.
+ */
+.word-list > .virtual-flow > .clipped-container > .sheet > .list-cell,
+.word-list:focused > .virtual-flow > .clipped-container > .sheet > .list-cell:focused {
+    -fx-background: -surface;
+    -fx-background-color: -list-divider, -surface;
+    -fx-background-insets: 0, 0 0 1 0;
+    -fx-padding: 8 12 8 12;
+}
+
+.word-list > .virtual-flow > .clipped-container > .sheet > .list-cell:empty {
+    -fx-background-color: -surface;
+}
+
+.word-list > .virtual-flow > .clipped-container > .sheet > .list-cell:filled:hover {
+    -fx-background: -row-hover;
+    -fx-background-color: -list-divider, -row-hover;
+}
+
+.word-list > .virtual-flow > .clipped-container > .sheet > .list-cell:filled:selected,
+.word-list:focused > .virtual-flow > .clipped-container > .sheet > .list-cell:filled:selected,
+.word-list:focused > .virtual-flow > .clipped-container > .sheet > .list-cell:filled:selected:focused {
+    -fx-background: -row-selected;
+    -fx-background-color: -list-divider, -row-selected-edge, -row-selected;
+    -fx-background-insets: 0, 0 0 1 0, 0 0 1 4;
+}
+
+.dictionary-word {
+    -fx-font-size: 22px;
+}
+
+/* ---------- Right-click menus and dropdowns ---------- */
+
+.context-menu {
+    -fx-background-color: -menu-border, -surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8, 7;
+    -fx-padding: 4;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.10), 12, 0, 0, 3);
+}
+
+.context-menu .menu-item {
+    -fx-background-radius: 6;
+    -fx-padding: 6 16 6 12;
+}
+
+.context-menu .menu-item:focused {
+    -fx-background: -row-selected;
+    -fx-background-color: -row-selected;
+}
+
+.context-menu .menu-item:focused > .label {
+    -fx-text-fill: -text;
+}
+
+.context-menu .menu > .right-container > .arrow {
+    -fx-background-color: -text-faint;
+}
+
+.context-menu .menu:focused > .right-container > .arrow {
+    -fx-background-color: -primary;
+}
+
+.combo-box-popup > .list-view > .virtual-flow > .clipped-container > .sheet > .list-cell:filled:hover,
+.combo-box-popup > .list-view > .virtual-flow > .clipped-container > .sheet > .list-cell:filled:selected {
+    -fx-background: -row-selected;
+    -fx-background-color: -row-selected;
+    -fx-text-fill: -text;
+}
+
+/* ---------- Confirm bars, titles, and messages ---------- */
+
+.confirm-bar {
+    -fx-background-color: -confirm-bg;
+    -fx-border-color: -confirm-border;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 12 16 12 16;
+}
+
+.confirm-question {
+    -fx-font-weight: bold;
+    -fx-text-fill: -wrong-text;
+}
+
+.deck-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+.action-row {
+    -fx-alignment: center-left;
+}
+
+.success {
+    -fx-text-fill: -success-text;
+}
+
+.error {
+    -fx-text-fill: -error-text;
+}
+
+.progress {
+    -fx-text-fill: -text-faint;
+}
+
+/* ---------- Review and quiz cards ---------- */
+
+.flashcard {
+    -fx-background-color: -surface;
+    -fx-background-radius: 12;
+    -fx-border-color: -border;
+    -fx-border-radius: 12;
+    -fx-padding: 32;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 12, 0, 0, 2);
+}
+
+.card-word {
+    -fx-font-size: 56px;
+}
+
+.card-reading {
+    -fx-font-size: 26px;
+    -fx-text-fill: -text-faint;
+}
+
+.card-meaning {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.card-example {
+    -fx-font-size: 18px;
+    -fx-text-fill: -text-3;
+}
+
+.card-message {
+    -fx-font-size: 20px;
+    -fx-text-alignment: center;
+}
+
+.card-prompt-meaning {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+}
+
+.button.quiz-choice {
+    -fx-font-size: 18px;
+    -fx-padding: 14 16 14 16;
+    -fx-alignment: center-left;
+}
+
+.button.quiz-choice.japanese-choice {
+    -fx-font-size: 26px;
+}
+
+.button.quiz-choice.choice-right {
+    -fx-background-color: -right-bg;
+    -fx-border-color: -right-border;
+    -fx-text-fill: -right-text;
+}
+
+.button.quiz-choice.choice-wrong {
+    -fx-background-color: -wrong-bg;
+    -fx-border-color: -wrong-border;
+    -fx-text-fill: -wrong-text;
+}
+
+/* After answering, a choice shows two lines: itself, then its reading and meaning, smaller. Both take
+   the button's color, so right and wrong answers stay green and red. */
+.button.quiz-choice .label {
+    -fx-text-fill: inherit;
+}
+
+.button.quiz-choice .label.choice-details {
+    -fx-font-size: 15px;
+}
+
+.button.quiz-choice.choice-faded {
+    -fx-opacity: 0.5;
+}
+
+.button.count-as-right {
+    -fx-font-size: 13px;
+}
+
+.missed-row {
+    -fx-padding: 8 0 8 0;
+    -fx-border-color: -divider;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* ---------- Page names: English with the Japanese name beside it ---------- */
+
+.title-japanese {
+    -fx-text-fill: -text;
+    -fx-font-size: 15px;
+}
+
+.nav-english {
+    -fx-text-fill: -text;
+}
+
+.toggle-button.nav-item:selected .nav-english {
+    -fx-text-fill: -accent-text;
+    -fx-font-weight: bold;
+}
+
+.toggle-button.nav-item .title-japanese {
+    -fx-font-size: 14px;
+}
+
+.toggle-button.nav-item:selected .title-japanese {
+    -fx-text-fill: -accent-text;
+}
+
+/* ---------- Home page ---------- */
+
+/* Home's one line of counts: "2017 words · 0% learned · 0 struggling". */
+/* Home's daily goal once it's met: the same quiet line, in the theme's accent color. */
+.label.home-stats.goal-done {
+    -fx-text-fill: -accent-text;
+}
+
+.home-stats {
+    -fx-font-size: 15px;
+    -fx-text-fill: -text-2;
+}
+
+.stat-number {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+.home-row {
+    -fx-background-color: -surface;
+    -fx-border-color: -row-border;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 10 14 10 14;
+}
+
+.home-row:hover {
+    -fx-background-color: -row-hover;
+    -fx-cursor: hand;
+}
+
+/* Home stands out at the top of the ☰ menu. */
+.toggle-button.nav-item.home-item {
+    -fx-background-color: -surface-sunken;
+    -fx-padding: 12 12 12 12;
+}
+
+.toggle-button.nav-item.home-item:hover {
+    -fx-background-color: -pressed;
+}
+
+.toggle-button.nav-item.home-item:selected {
+    -fx-background-color: -selected-strong;
+}
+
+.toggle-button.nav-item.home-item .nav-english {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.toggle-button.nav-item.home-item .title-japanese {
+    -fx-font-size: 16px;
+}
+
+.menu-divider {
+    -fx-min-height: 1px;
+    -fx-max-height: 1px;
+    -fx-background-color: -border;
+    -fx-padding: 0;
+}
+
+.button.menu-button-icon {
+    -fx-text-fill: -text;
+    -fx-font-weight: bold;
+}
+
+/* A scrolling area that blends into the page: no border or -surface box around it. */
+.scroll-pane.plain-scroll,
+.scroll-pane.plain-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+/* ---------- Translate page ---------- */
+
+.engine-badge {
+    -fx-padding: 4 12 4 12;
+    -fx-background-radius: 12;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.engine-badge.engine-claude {
+    -fx-background-color: -tag-blue-strong;
+    -fx-text-fill: -accent-text-strong;
+}
+
+.engine-badge.engine-mymemory {
+    -fx-background-color: -tag-gray;
+    -fx-text-fill: -text-2;
+}
+
+.settings-panel {
+    -fx-background-color: -surface;
+    -fx-border-color: -border;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 16 18 16 18;
+}
+
+.text-area.translate-input {
+    -fx-font-size: 18px;
+    -fx-background-color: -control-border, -surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8, 7;
+}
+
+.text-area.translate-input:focused {
+    -fx-background-color: -focus, -surface;
+}
+
+.text-area.translate-input > .scroll-pane > .viewport,
+.text-area.translate-input > .scroll-pane > .viewport > .content {
+    -fx-background-color: -surface;
+}
+
+.translation-card {
+    -fx-background-color: -surface;
+    -fx-border-color: -border;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 14 16 14 16;
+    -fx-min-height: 120px;
+}
+
+.translation-text {
+    -fx-font-size: 22px;
+    -fx-text-fill: -text;
+}
+
+.translate-placeholder {
+    -fx-text-fill: -text-3;
+}
+
+.button.swap-button {
+    -fx-font-size: 18px;
+    -fx-padding: 6 12 6 12;
+}
+
+.engine-used {
+    -fx-font-size: 13px;
+    -fx-text-fill: -text-2;
+}
+
+.engine-used.engine-claude {
+    -fx-text-fill: -accent-text-strong;
+}
+
+.fallback-notice {
+    -fx-background-color: -warn-bg;
+    -fx-text-fill: -warn-text-strong;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14 10 14;
+}
+
+.translation-note {
+    -fx-background-color: -selected;
+    -fx-text-fill: -text;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14 10 14;
+}
+
+.card-heading {
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+/* Readings stay quiet: plain dark text, not large, bold, or colored. */
+.pronunciation-kana {
+    -fx-font-size: 17px;
+    -fx-text-fill: -text;
+}
+
+.pronunciation-romaji {
+    -fx-font-size: 15px;
+    -fx-text-fill: -text-2;
+}
+
+.reading-note {
+    -fx-font-size: 13px;
+    -fx-text-fill: -text-2;
+}
+
+.extras-hint {
+    -fx-text-fill: -text-2;
+}
+
+/* The sections open and close when their title is clicked; flat, like the rest of the app. */
+.titled-pane.translate-section > .title {
+    -fx-background-color: -surface;
+    -fx-border-color: -border;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 10 14 10 14;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+    -fx-cursor: hand;
+}
+
+.titled-pane.translate-section > .title:hover {
+    -fx-background-color: -row-hover;
+}
+
+.titled-pane.translate-section:expanded > .title {
+    -fx-background-radius: 8 8 0 0;
+    -fx-border-radius: 8 8 0 0;
+}
+
+.titled-pane.translate-section > .title > .arrow-button > .arrow {
+    -fx-background-color: -primary;
+}
+
+.titled-pane.translate-section > .content {
+    -fx-background-color: -surface;
+    -fx-border-color: -border;
+    -fx-border-width: 0 1 1 1;
+    -fx-background-radius: 0 0 8 8;
+    -fx-border-radius: 0 0 8 8;
+    -fx-padding: 12 16 14 16;
+}
+
+.breakdown-row {
+    -fx-padding: 8 0 8 0;
+    -fx-border-color: -list-divider;
+    -fx-border-width: 0 0 1 0;
+}
+
+.breakdown-header .label {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: -text-2;
+}
+
+.breakdown-japanese {
+    -fx-font-size: 20px;
+}
+
+.grammar-part {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -accent-text-strong;
+}
+
+.alternative-style {
+    -fx-background-color: -tag-blue;
+    -fx-text-fill: -accent-text-strong;
+    -fx-background-radius: 10;
+    -fx-padding: 3 10 3 10;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-min-width: 90px;
+    -fx-alignment: center;
+}
+
+.alternative-japanese {
+    -fx-font-size: 20px;
+}
+
+.history-source {
+    -fx-font-weight: bold;
+}
+
+/* Words in a translated sentence can be right-clicked to add them to a deck. */
+.word-row:hover {
+    -fx-background-color: -row-hover;
+}
+
+/* The small 🔊 next to words: quiet until hovered, so it doesn't crowd the lists. */
+.button.listen-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0 6 0 6;
+    -fx-font-size: 14px;
+    -fx-text-fill: -text-2;
+}
+
+.button.listen-button:hover {
+    -fx-background-color: -selected;
+}
+
+/* The A / あ / ア switch beside a box: あ types romaji as hiragana, ア as katakana. */
+.button.kana-switch {
+    -fx-min-width: 36px;
+    -fx-padding: 4 8 4 8;
+    -fx-font-size: 14px;
+}
+
+/* ---------- Grammar page ---------- */
+
+.lesson-list .list-cell:filled {
+    -fx-padding: 10 12 10 12;
+}
+
+.lesson-text {
+    -fx-text-fill: -text;
+}
+
+.lesson-point {
+    -fx-text-fill: -text;
+    -fx-padding: 0 0 0 12;
+}
+
+.lesson-card {
+    -fx-background-color: -surface;
+    -fx-border-color: -border;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-padding: 6 18 14 18;
+}
+
+.example-japanese {
+    -fx-font-size: 20px;
+    -fx-text-fill: -text;
+}
+
+.example-reading {
+    -fx-font-size: 15px;
+    -fx-text-fill: -text;
+}
+
+.example-romaji {
+    -fx-font-size: 14px;
+    -fx-text-fill: -text-2;
+}
+
+.question-prompt {
+    -fx-font-size: 20px;
+    -fx-text-fill: -text;
+    -fx-padding: 10 0 0 0;
+}
+
+.button.grammar-choice {
+    -fx-font-size: 17px;
+    -fx-min-width: 64px;
+    -fx-padding: 8 16 8 16;
+}
+
+/* Answered choices stay readable (not faded) so the right and wrong colors show. */
+.button.grammar-choice:disabled {
+    -fx-opacity: 1;
+}
+
+.button.grammar-choice.choice-right {
+    -fx-background-color: -right-bg;
+    -fx-border-color: -right-border;
+    -fx-text-fill: -right-text;
+}
+
+.button.grammar-choice.choice-wrong {
+    -fx-background-color: -wrong-bg;
+    -fx-border-color: -wrong-border;
+    -fx-text-fill: -wrong-text;
+}
+
+.speaker {
+    -fx-font-weight: bold;
+    -fx-text-fill: -accent-text-strong;
+    -fx-min-width: 64px;
+}
+
+/* A level's heading in the lesson list (N5 · Beginner): a quiet band, not a selectable row. */
+.lesson-list .list-cell.level-cell,
+.lesson-list .list-cell.level-cell:filled:hover,
+.lesson-list:focused .list-cell.level-cell:filled:selected {
+    -fx-background-color: -surface-sunken;
+    -fx-padding: 12 12 10 12;
+}
+
+.level-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+.hyperlink.web-link {
+    -fx-text-fill: -accent-text;
+    -fx-border-color: transparent;
+    -fx-padding: 2 0 2 0;
+    -fx-font-size: 15px;
+}
+
+.hyperlink.web-link:hover {
+    -fx-underline: true;
+}
+
+/* Sentences in grammar lessons can be right-clicked to add their words to a deck. */
+.sentence-row:hover {
+    -fx-background-color: -row-hover;
+}
+
+/* Words / Grammar on the Quiz page: two joined buttons, the chosen one filled. */
+.toggle-button.mode-choice {
+    -fx-padding: 8 22 8 22;
+    -fx-font-size: 16px;
+}
+
+.toggle-button.mode-choice:selected {
+    -fx-background-color: -selected;
+    -fx-border-color: -focus;
+    -fx-text-fill: -accent-text;
+    -fx-font-weight: bold;
+}
+
+.new-question-tag {
+    -fx-background-color: -tag-blue;
+    -fx-text-fill: -accent-text-strong;
+    -fx-background-radius: 10;
+    -fx-padding: 2 10 2 10;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Readings under grammar questions and choices: small and quiet, like the Translate page's. */
+.question-reading {
+    -fx-font-size: 14px;
+    -fx-text-fill: -text-2;
+    -fx-font-weight: normal;
+}
+
+.choice-text {
+    -fx-text-fill: inherit;
+}
+
+/* The grip under the Translate box, dragged to make the box taller. */
+.resize-grip {
+    -fx-min-width: 48px;
+    -fx-max-width: 48px;
+    -fx-min-height: 5px;
+    -fx-max-height: 5px;
+    -fx-background-color: -strong-border;
+    -fx-background-radius: 3;
+}
+
+/* While the switch is on あ or ア, it gets the same soft highlight as other chosen buttons. */
+.button.kana-switch.kana-on {
+    -fx-background-color: -selected;
+    -fx-border-color: -focus;
+    -fx-text-fill: -accent-text;
+    -fx-font-weight: bold;
+}
+
+/* The kanji suggestions that open under a box when Space is pressed in あ mode. */
+.kanji-suggestions {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.12), 12, 0, 0, 3);
+}
+
+.suggestion-kanji {
+    -fx-font-size: 20px;
+    -fx-text-fill: -text;
+}
+
+/* ---------- Kana page ---------- */
+
+.button.kana-tile {
+    -fx-min-width: 74px;
+    -fx-min-height: 74px;
+    -fx-pref-width: 74px;
+    -fx-padding: 4;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.kana-character {
+    -fx-font-size: 28px;
+    -fx-text-fill: -text;
+}
+
+.kana-romaji {
+    -fx-font-size: 13px;
+    -fx-text-fill: -text-2;
+}
+
+.kana-heading {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text-2;
+}
+
+/* "Look up" and "Study" before Home's rows of page buttons. */
+/* The handle on the deck list's right edge, dragged to widen the list for long deck names. */
+.list-resize-handle {
+    -fx-min-width: 6px;
+    -fx-pref-width: 6px;
+    -fx-max-width: 6px;
+    -fx-background-color: -border;
+}
+
+.list-resize-handle:hover {
+    -fx-background-color: -chart;
+}
+
+/* The Anki field names above the import dropdowns. */
+.import-field-name {
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+/* The number of words to work on, between its − and + buttons on Settings. */
+.settings-count {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-min-width: 90px;
+    -fx-alignment: center;
+}
+
+/* One word in a deck's "Working on" list. */
+.working-on-row {
+    -fx-alignment: center-left;
+    -fx-padding: 2 0 2 0;
+}
+
+/* The "Next step" line at the top of Home: one slim, flat filled row like the tiles. */
+.start-here {
+    -fx-background-color: -surface;
+    -fx-background-radius: 8;
+    -fx-padding: 6 8 6 16;
+}
+
+.start-here-progress {
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+/* The few words under each page button on Home saying what the page is for. */
+/* A link beside a section title, as small as the gray words next to it so they sit level. */
+.hyperlink.web-link.section-link {
+    -fx-font-size: 12px;
+}
+
+.page-button-purpose {
+    -fx-font-size: 12px;
+    -fx-text-fill: -text-2;
+}
+
+/* Home's recently used tiles: flat, filled, no border, like a music app's quick picks. */
+.button.quick-tile {
+    -fx-background-color: -surface;
+    -fx-border-color: transparent;
+    -fx-background-radius: 8;
+    -fx-padding: 8 12 8 8;
+}
+
+.button.quick-tile:hover {
+    -fx-background-color: -tile-hover;
+}
+
+/* The square at the left of a tile, holding the page's Japanese name. */
+.quick-tile-square {
+    -fx-background-color: -tag-blue;
+    -fx-text-fill: -tag-blue-text;
+    -fx-background-radius: 6;
+    /* One size for every square, so the names beside them line up. */
+    -fx-min-width: 56px;
+    -fx-pref-width: 56px;
+    -fx-max-width: 56px;
+    -fx-min-height: 48px;
+    -fx-alignment: center;
+    -fx-font-size: 14px;
+}
+
+.quick-tile-name {
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+/* The top bar's rounded search, like a music app's: a soft pill with the 🔍 inside it. */
+.app-search {
+    -fx-background-color: -surface-sunken;
+    -fx-background-radius: 18;
+    -fx-border-color: -control-border;
+    -fx-border-radius: 18;
+    -fx-padding: 0 14 0 14;
+}
+
+.app-search-icon {
+    -fx-text-fill: -text-2;
+}
+
+.text-field.app-search-field,
+.text-field.app-search-field:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 4 0 4 0;
+}
+
+/* What a search result is ("Your words", "Grammar"), in the accent color so the rows scan easily. */
+.app-search-kind {
+    -fx-text-fill: -accent-text;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.app-search-title {
+    -fx-text-fill: -text;
+}
+
+/* An Immersion page tile: flat and filled like Home's tiles, and clickable. */
+.immersion-tile {
+    -fx-background-color: -surface;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14 12 10;
+    -fx-cursor: hand;
+}
+
+.immersion-tile:hover,
+.immersion-tile:focused {
+    -fx-background-color: -tile-hover;
+}
+
+/* Scroll bars blend into the page: a thin rounded handle on no track, no arrow buttons, a little
+   stronger while the mouse is on it. */
+.scroll-bar {
+    -fx-background-color: transparent;
+    -fx-padding: 2;
+}
+
+.scroll-bar:vertical {
+    -fx-pref-width: 10;
+}
+
+.scroll-bar:horizontal {
+    -fx-pref-height: 10;
+}
+
+.scroll-bar .track,
+.scroll-bar .track-background {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: -track;
+    -fx-background-radius: 4;
+    -fx-background-insets: 0;
+}
+
+.scroll-bar:hover .thumb,
+.scroll-bar .thumb:pressed {
+    -fx-background-color: -chart;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+.scroll-pane > .corner {
+    -fx-background-color: transparent;
+}
+
+/* A theme's colors on its button in Settings: two small round dots with a thin edge, so a white
+   page color still shows. */
+.theme-dot {
+    -fx-min-width: 14px;
+    -fx-min-height: 14px;
+    -fx-max-width: 14px;
+    -fx-max-height: 14px;
+    -fx-background-radius: 7;
+    -fx-border-color: -strong-border;
+    -fx-border-radius: 7;
+}
+
+/* The Stats page: one big story card at a time, quiet like the rest of the app. */
+.stats-card {
+    -fx-background-color: -surface;
+    -fx-background-radius: 16;
+    -fx-padding: 40 48 40 48;
+}
+
+.stats-caption {
+    -fx-font-size: 22px;
+    -fx-text-fill: -text-2;
+}
+
+.stats-big {
+    -fx-font-size: 72px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -accent-text;
+}
+
+.stats-unit {
+    -fx-font-size: 22px;
+    -fx-text-fill: -text;
+}
+
+.stats-note {
+    -fx-font-size: 16px;
+    -fx-text-fill: -text-faint;
+}
+
+.stats-dot {
+    -fx-min-width: 8px;
+    -fx-min-height: 8px;
+    -fx-max-width: 8px;
+    -fx-max-height: 8px;
+    -fx-background-radius: 4;
+}
+
+.stats-dot-on {
+    -fx-background-color: -accent;
+}
+
+.stats-dot-off {
+    -fx-background-color: -track;
+}
+
+/* The Stats cards' pictures: day bars, a ring, and a bar split by how well words are known. */
+.stats-bar {
+    -fx-background-radius: 4 4 0 0;
+}
+
+.stats-bar-off {
+    -fx-background-color: -tag-blue-strong;
+}
+
+.stats-bar-on {
+    -fx-background-color: -accent;
+}
+
+.stats-ring-track {
+    -fx-stroke: -track;
+}
+
+.stats-ring-fill {
+    -fx-stroke: -accent;
+}
+
+.stats-split {
+    -fx-background-color: -track;
+    -fx-background-radius: 7;
+}
+
+.stats-split-mastered {
+    -fx-background-color: -progress;
+}
+
+.stats-split-learning {
+    -fx-background-color: -tag-blue-strong;
+}
+
+.stats-split-struggling {
+    -fx-background-color: -warn-bg;
+}
+
+.stats-split-new {
+    -fx-background-color: -track;
+}

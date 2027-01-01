@@ -1,0 +1,2021 @@
+{
+  "levels": [
+    {
+      "level": "N5",
+      "title": "Beginner",
+      "description": "The basics for introducing yourself, talking about what you like and do every day, asking questions, and making plans.",
+      "lessons": [
+        {
+          "id": "n5-01",
+          "title": "Sentences, です and questions",
+          "japaneseTitle": "AはBです",
+          "points": [
+            "A は B です: A is B",
+            "じゃありません: is not",
+            "でした and じゃありませんでした: was, was not",
+            "か: turning a sentence into a question",
+            "はい and いいえ: yes and no",
+            "さん: the polite ending for other people's names"
+          ],
+          "sections": [
+            {
+              "heading": "A は B です",
+              "explanation": [
+                "The simplest Japanese sentence says \"A is B\": A は B です.",
+                "• は marks the topic, what the sentence is about. It is written は but read \"wa\".",
+                "• です is the polite \"is / am / are\". It comes at the end, because Japanese sentences end with the verb or with です.",
+                "• There is no \"a\" or \"the\", and nouns have no plural: 学生 can mean \"a student\" or \"students\"."
+              ],
+              "examples": [
+                {"japanese": "私は学生です。", "reading": "わたし は がくせい です。", "english": "I am a student."},
+                {"japanese": "これは本です。", "reading": "これ は ほん です。", "english": "This is a book."},
+                {"japanese": "田中さんは先生です。", "reading": "たなか さん は せんせい です。", "english": "Tanaka-san is a teacher."}
+              ]
+            },
+            {
+              "heading": "Is not, was, and was not",
+              "explanation": [
+                "です changes its ending to say \"is not\" and to talk about the past:",
+                "• じゃありません: is not. In writing you'll also see ではありません, which means the same and is a little more formal.",
+                "• でした: was.",
+                "• じゃありませんでした: was not."
+              ],
+              "examples": [
+                {"japanese": "私は先生じゃありません。", "reading": "わたし は せんせい じゃ ありません。", "english": "I'm not a teacher."},
+                {"japanese": "昨日は雨でした。", "reading": "きのう は あめ でした。", "english": "It was rainy yesterday."},
+                {"japanese": "昨日は休みじゃありませんでした。", "reading": "きのう は やすみ じゃ ありませんでした。", "english": "Yesterday wasn't a day off."}
+              ]
+            },
+            {
+              "heading": "Questions with か",
+              "explanation": [
+                "To ask a question, add か at the end. Nothing else changes, not even the word order.",
+                "Answer with はい (yes) or いいえ (no), and repeat the sentence.",
+                "Add さん after other people's names to be polite, but never after your own name."
+              ],
+              "examples": [
+                {"japanese": "学生ですか。", "reading": "がくせい です か。", "english": "Are you a student?"},
+                {"japanese": "はい、学生です。", "reading": "はい、 がくせい です。", "english": "Yes, I am."},
+                {"japanese": "いいえ、学生じゃありません。", "reading": "いいえ、 がくせい じゃ ありません。", "english": "No, I'm not."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Meeting someone new at school",
+            "lines": [
+              {"speaker": "Ken", "japanese": "はじめまして。ケンです。", "reading": "はじめまして。 けん です。", "english": "Nice to meet you. I'm Ken."},
+              {"speaker": "Yui", "japanese": "はじめまして。ユイです。よろしくお願いします。", "reading": "はじめまして。 ゆい です。 よろしく おねがい します。", "english": "Nice to meet you. I'm Yui. I look forward to getting to know you."},
+              {"speaker": "Ken", "japanese": "ユイさんは学生ですか。", "reading": "ゆい さん は がくせい です か。", "english": "Are you a student, Yui?"},
+              {"speaker": "Yui", "japanese": "はい、学生です。ケンさんは？", "reading": "はい、 がくせい です。 けん さん は？", "english": "Yes, I am. And you, Ken?"},
+              {"speaker": "Ken", "japanese": "いいえ、学生じゃありません。先生です。", "reading": "いいえ、 がくせい じゃ ありません。 せんせい です。", "english": "No, I'm not a student. I'm a teacher."}
+            ]
+          },
+          "questions": [
+            {"prompt": "私＿ケンです。", "hint": "I'm Ken.", "choices": ["は", "を", "で", "か"], "answer": 0,
+             "explanation": "は marks the topic: \"as for me, (I) am Ken\"."},
+            {"prompt": "これは本です＿。", "hint": "Is this a book?", "choices": ["か", "は", "の", "を"], "answer": 0,
+             "explanation": "か at the end turns a sentence into a question."},
+            {"prompt": "Which means \"I am not a student\"?", "hint": "", "choices": ["学生じゃありません。", "学生でした。", "学生ですか。", "学生です。"], "answer": 0,
+             "explanation": "じゃありません is the polite \"is not\"."},
+            {"prompt": "Which means \"It was rainy\"?", "hint": "", "choices": ["雨でした。", "雨です。", "雨じゃありません。", "雨ですか。"], "answer": 0,
+             "explanation": "でした is the past of です."},
+            {"prompt": "Which is the right way to introduce yourself as Ken?", "hint": "", "choices": ["ケンです。", "ケンさんです。", "ケンさんですか。", "ケンをです。"], "answer": 0,
+             "explanation": "さん is only for other people's names, never your own."}
+          ],
+          "extraQuestions": [
+            {"prompt": "田中さんは学生じゃ＿。", "hint": "Tanaka-san isn't a student.", "choices": ["ありません", "あります", "でした", "です"], "answer": 0,
+             "explanation": "じゃありません is the polite \"is not\"."},
+            {"prompt": "昨日は日曜日＿。", "hint": "Yesterday was Sunday.", "choices": ["でした", "です", "じゃありません", "ですか"], "answer": 0,
+             "explanation": "でした is the past of です."},
+            {"prompt": "Which sentence asks \"Is this a pen?\"", "hint": "", "choices": ["これはペンですか。", "これはペンです。", "これはペンでした。", "これはペンじゃありません。"], "answer": 0,
+             "explanation": "Adding か at the end makes a question."},
+            {"prompt": "先生ですか。いいえ、先生＿。", "hint": "Are you a teacher? No, I'm not.", "choices": ["じゃありません", "です", "でした", "ですか"], "answer": 0,
+             "explanation": "いいえ is followed by the negative: じゃありません."},
+            {"prompt": "Which is the polite way to refer to your classmate Yuki?", "hint": "", "choices": ["ユキさん", "ユキか", "ユキです", "ユキの"], "answer": 0,
+             "explanation": "さん goes after other people's names."}
+          ],
+          "writing": [
+            {"prompt": "Introduce yourself: say your name and that you are a student.",
+             "answer": {"japanese": "はじめまして。アレックスです。学生です。", "reading": "はじめまして。 あれっくす です。 がくせい です。", "english": "Nice to meet you. I'm Alex. I'm a student."}},
+            {"prompt": "Ask someone politely if they are a teacher.",
+             "answer": {"japanese": "先生ですか。", "reading": "せんせい です か。", "english": "Are you a teacher?"}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Expressing state-of-being", "url": "https://guidetojapanese.org/learn/grammar/stateofbeing"},
+            {"title": "Tofugu: The particle は", "url": "https://www.tofugu.com/japanese-grammar/particle-wa/"}
+          ]
+        },
+        {
+          "id": "n5-02",
+          "title": "Particles 1: は, が, を, の, も",
+          "japaneseTitle": "は・が・を・の・も",
+          "points": [
+            "を: the thing an action is done to",
+            "が: the subject, used with 好き, question words, and new information",
+            "は and が: what each one does",
+            "の: 's and of",
+            "も: also, too"
+          ],
+          "sections": [
+            {
+              "heading": "を and the verb at the end",
+              "explanation": [
+                "A sentence with an action usually goes: topic は, thing を, verb.",
+                "• を marks the thing the action is done to: what you eat, read, or watch. It is written を but read \"o\".",
+                "• The verb always comes last. The other parts can swap places, because the particles show each word's role."
+              ],
+              "examples": [
+                {"japanese": "私はりんごを食べます。", "reading": "わたし は りんご を たべます。", "english": "I eat apples."},
+                {"japanese": "毎日、日本語を勉強します。", "reading": "まいにち、 にほんご を べんきょう します。", "english": "I study Japanese every day."},
+                {"japanese": "友達は本を読みます。", "reading": "ともだち は ほん を よみます。", "english": "My friend reads books."}
+              ]
+            },
+            {
+              "heading": "が, and how it differs from は",
+              "explanation": [
+                "が marks the subject: who does something, or what something is like. Use が:",
+                "• with 好き (like), 嫌い (dislike), 上手 (good at): 猫が好きです, \"I like cats\".",
+                "• after question words like だれ and 何, and in the answer to them.",
+                "• with ある and いる, \"there is\" (lesson 9).",
+                "The difference: は means \"as for X\" and talks about something already known, while が points out which one, often something new."
+              ],
+              "examples": [
+                {"japanese": "私は猫が好きです。", "reading": "わたし は ねこ が すき です。", "english": "I like cats."},
+                {"japanese": "だれが来ますか。", "reading": "だれ が きます か。", "english": "Who is coming?"},
+                {"japanese": "田中さんが来ます。", "reading": "たなか さん が きます。", "english": "Tanaka-san is coming."}
+              ]
+            },
+            {
+              "heading": "の: 's and of",
+              "explanation": [
+                "の joins two nouns: A の B means \"A's B\" or \"B of A\". 私の本 is \"my book\", 日本の車 is \"a Japanese car\".",
+                "The order is the opposite of English \"of\", and you can chain it: 母の友達の猫 is \"my mother's friend's cat\"."
+              ],
+              "examples": [
+                {"japanese": "これは私の本です。", "reading": "これ は わたし の ほん です。", "english": "This is my book."},
+                {"japanese": "日本の車は高いです。", "reading": "にほん の くるま は たかい です。", "english": "Japanese cars are expensive."}
+              ]
+            },
+            {
+              "heading": "も: also, too",
+              "explanation": [
+                "も means \"also\" or \"too\". It takes the place of は, が, or を."
+              ],
+              "examples": [
+                {"japanese": "私も学生です。", "reading": "わたし も がくせい です。", "english": "I'm a student too."},
+                {"japanese": "犬も好きです。", "reading": "いぬ も すき です。", "english": "I like dogs too."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Talking about what you like",
+            "lines": [
+              {"speaker": "Yui", "japanese": "ケンさんは何が好きですか。", "reading": "けん さん は なに が すき です か。", "english": "What do you like, Ken?"},
+              {"speaker": "Ken", "japanese": "私はゲームが好きです。", "reading": "わたし は げーむ が すき です。", "english": "I like games."},
+              {"speaker": "Yui", "japanese": "私もゲームが好きです！", "reading": "わたし も げーむ が すき です！", "english": "I like games too!"},
+              {"speaker": "Ken", "japanese": "ユイさんの好きなゲームは何ですか。", "reading": "ゆい さん の すき な げーむ は なん です か。", "english": "What kind of game is your favorite?"},
+              {"speaker": "Yui", "japanese": "パズルゲームです。", "reading": "ぱずる げーむ です。", "english": "Puzzle games."}
+            ]
+          },
+          "questions": [
+            {"prompt": "私はパン＿食べます。", "hint": "I eat bread.", "choices": ["を", "が", "の", "も"], "answer": 0,
+             "explanation": "Bread is what gets eaten, so it takes を."},
+            {"prompt": "私は犬＿好きです。", "hint": "I like dogs.", "choices": ["が", "を", "の", "で"], "answer": 0,
+             "explanation": "The thing you like takes が with 好き."},
+            {"prompt": "だれ＿来ますか。", "hint": "Who is coming?", "choices": ["が", "は", "を", "の"], "answer": 0,
+             "explanation": "A question word can't be the topic, so it takes が, not は."},
+            {"prompt": "私＿車", "hint": "my car", "choices": ["の", "も", "が", "を"], "answer": 0,
+             "explanation": "の joins the two nouns: my car."},
+            {"prompt": "私＿学生です。", "hint": "I'm a student too.", "choices": ["も", "の", "を", "が"], "answer": 0,
+             "explanation": "も means \"too\" and takes the place of は."}
+          ],
+          "extraQuestions": [
+            {"prompt": "水＿飲みます。", "hint": "I drink water.", "choices": ["を", "が", "の", "も"], "answer": 0,
+             "explanation": "What you drink takes を."},
+            {"prompt": "私は音楽＿好きです。", "hint": "I like music.", "choices": ["が", "を", "で", "に"], "answer": 0,
+             "explanation": "What you like takes が with 好き."},
+            {"prompt": "何＿ありますか。", "hint": "What is there?", "choices": ["が", "を", "は", "の"], "answer": 0,
+             "explanation": "Question words take が, and so does what exists with ある."},
+            {"prompt": "これは先生＿かばんです。", "hint": "This is the teacher's bag.", "choices": ["の", "が", "を", "も"], "answer": 0,
+             "explanation": "の joins two nouns: the teacher's bag."},
+            {"prompt": "田中さんは学生です。山田さん＿学生です。", "hint": "Tanaka-san is a student. Yamada-san is a student too.", "choices": ["も", "の", "を", "が"], "answer": 0,
+             "explanation": "も means \"too\"."}
+          ],
+          "writing": [
+            {"prompt": "Say what food you like.",
+             "answer": {"japanese": "私はラーメンが好きです。", "reading": "わたし は らーめん が すき です。", "english": "I like ramen."}},
+            {"prompt": "Say that you eat bread every morning.",
+             "answer": {"japanese": "毎朝パンを食べます。", "reading": "まいあさ ぱん を たべます。", "english": "I eat bread every morning."}}
+          ],
+          "links": [
+            {"title": "Tofugu: The particle が", "url": "https://www.tofugu.com/japanese-grammar/particle-ga/"},
+            {"title": "Tofugu: The particle を", "url": "https://www.tofugu.com/japanese-grammar/particle-wo/"},
+            {"title": "Tae Kim: Introduction to particles", "url": "https://guidetojapanese.org/learn/grammar/particlesintro"}
+          ]
+        },
+        {
+          "id": "n5-03",
+          "title": "Particles 2: に, で, へ, と, や, から, まで",
+          "japaneseTitle": "に・で・へ・と・から",
+          "points": [
+            "に: where you go, an exact time, where something is",
+            "で: where an action happens, and how (by bus, with chopsticks)",
+            "へ: toward a place",
+            "と: and (a full list), with (a person)",
+            "や: and (some examples from a longer list)",
+            "から and まで: from and until"
+          ],
+          "sections": [
+            {
+              "heading": "に and で",
+              "explanation": [
+                "に and で both often translate as \"at\" or \"in\", but they mean different things.",
+                "• に marks where something goes (学校に行く, \"go to school\") and the exact time something happens (七時に, \"at seven\").",
+                "• で marks where an action takes place (図書館で勉強する, \"study at the library\") and the way or tool you use (バスで, \"by bus\").",
+                "A quick test: moving to a place or a time takes に; doing something there takes で. Words like 今日 (today) and 毎日 (every day) take neither."
+              ],
+              "examples": [
+                {"japanese": "私は学校に行きます。", "reading": "わたし は がっこう に いきます。", "english": "I go to school."},
+                {"japanese": "七時に起きます。", "reading": "しちじ に おきます。", "english": "I get up at seven."},
+                {"japanese": "図書館で勉強します。", "reading": "としょかん で べんきょう します。", "english": "I study at the library."},
+                {"japanese": "バスで駅に行きます。", "reading": "ばす で えき に いきます。", "english": "I go to the station by bus."}
+              ]
+            },
+            {
+              "heading": "へ: toward",
+              "explanation": [
+                "へ marks the direction you're heading. It is written へ but read \"e\". With verbs of going, it works much like に."
+              ],
+              "examples": [
+                {"japanese": "日本へ行きます。", "reading": "にほん へ いきます。", "english": "I'm going to Japan."}
+              ]
+            },
+            {
+              "heading": "と and や",
+              "explanation": [
+                "• と joins nouns into a complete list: パンと卵, \"bread and eggs\" (and nothing else). After a person, と means \"with\".",
+                "• や gives a few examples from a longer list: \"books, pens, and so on\"."
+              ],
+              "examples": [
+                {"japanese": "パンと卵を買います。", "reading": "ぱん と たまご を かいます。", "english": "I buy bread and eggs."},
+                {"japanese": "友達と映画を見ます。", "reading": "ともだち と えいが を みます。", "english": "I watch a movie with a friend."},
+                {"japanese": "机の上に本やペンがあります。", "reading": "つくえ の うえ に ほん や ぺん が あります。", "english": "There are books, pens, and other things on the desk."}
+              ]
+            },
+            {
+              "heading": "から and まで",
+              "explanation": [
+                "から means \"from\" and まで means \"until\" or \"as far as\", for both times and places."
+              ],
+              "examples": [
+                {"japanese": "九時から五時まで働きます。", "reading": "くじ から ごじ まで はたらきます。", "english": "I work from nine to five."},
+                {"japanese": "駅から家まで歩きます。", "reading": "えき から いえ まで あるきます。", "english": "I walk from the station to my house."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Weekend plans",
+            "lines": [
+              {"speaker": "Ken", "japanese": "土曜日に何をしますか。", "reading": "どようび に なに を します か。", "english": "What are you doing on Saturday?"},
+              {"speaker": "Yui", "japanese": "友達と渋谷へ行きます。", "reading": "ともだち と しぶや へ いきます。", "english": "I'm going to Shibuya with a friend."},
+              {"speaker": "Ken", "japanese": "何で行きますか。", "reading": "なに で いきます か。", "english": "How are you getting there?"},
+              {"speaker": "Yui", "japanese": "電車で行きます。十時から六時まで遊びます。", "reading": "でんしゃ で いきます。 じゅうじ から ろくじ まで あそびます。", "english": "By train. We'll hang out from ten to six."},
+              {"speaker": "Ken", "japanese": "いいですね。", "reading": "いい です ね。", "english": "Sounds nice."}
+            ]
+          },
+          "questions": [
+            {"prompt": "家＿ご飯を食べます。", "hint": "I eat at home.", "choices": ["で", "に", "を", "は"], "answer": 0,
+             "explanation": "Eating is an action that happens at home, so it takes で."},
+            {"prompt": "日本＿行きます。", "hint": "I'm going to Japan.", "choices": ["に", "で", "を", "の"], "answer": 0,
+             "explanation": "Japan is where you're going, so it takes に (へ would work too)."},
+            {"prompt": "友達＿映画を見ます。", "hint": "I watch a movie with a friend.", "choices": ["と", "で", "を", "や"], "answer": 0,
+             "explanation": "After a person, と means \"with\"."},
+            {"prompt": "九時＿働きます。", "hint": "I work from nine o'clock.", "choices": ["から", "まで", "で", "と"], "answer": 0,
+             "explanation": "から means \"from\"; まで would mean \"until\"."},
+            {"prompt": "バス＿学校に行きます。", "hint": "I go to school by bus.", "choices": ["で", "に", "と", "から"], "answer": 0,
+             "explanation": "The way you travel takes で."}
+          ],
+          "extraQuestions": [
+            {"prompt": "公園＿遊びます。", "hint": "I play in the park.", "choices": ["で", "に", "を", "へ"], "answer": 0,
+             "explanation": "Playing is an action that happens in the park, so it takes で."},
+            {"prompt": "毎朝六時＿起きます。", "hint": "I get up at six every morning.", "choices": ["に", "で", "から", "と"], "answer": 0,
+             "explanation": "An exact time takes に."},
+            {"prompt": "母＿買い物に行きます。", "hint": "I go shopping with my mother.", "choices": ["と", "や", "で", "に"], "answer": 0,
+             "explanation": "After a person, と means \"with\"."},
+            {"prompt": "月曜日＿金曜日まで働きます。", "hint": "I work from Monday to Friday.", "choices": ["から", "まで", "に", "で"], "answer": 0,
+             "explanation": "から means \"from\" and pairs with まで, \"until\"."},
+            {"prompt": "Which means \"I bought things like apples and bananas\"?", "hint": "", "choices": ["りんごやバナナを買いました。", "りんごやバナナや。", "りんごをやバナナ買いました。", "やりんごバナナを買いました。"], "answer": 0,
+             "explanation": "や goes between the nouns, and the whole list takes を."}
+          ],
+          "writing": [
+            {"prompt": "Say that you go to school by train.",
+             "answer": {"japanese": "電車で学校に行きます。", "reading": "でんしゃ で がっこう に いきます。", "english": "I go to school by train."}},
+            {"prompt": "Say that you study from seven until nine.",
+             "answer": {"japanese": "七時から九時まで勉強します。", "reading": "しちじ から くじ まで べんきょう します。", "english": "I study from seven until nine."}}
+          ],
+          "links": [
+            {"title": "Tofugu: The particle に", "url": "https://www.tofugu.com/japanese-grammar/particle-ni/"},
+            {"title": "Tofugu: The particle で", "url": "https://www.tofugu.com/japanese-grammar/particle-de/"},
+            {"title": "Tae Kim: Particles used with verbs", "url": "https://guidetojapanese.org/learn/grammar/verbparticles"}
+          ]
+        },
+        {
+          "id": "n5-04",
+          "title": "This, that, and question words",
+          "japaneseTitle": "これ・それ・どこ・何",
+          "points": [
+            "これ, それ, あれ, どれ: this one, that one, that one over there, which one",
+            "この, その, あの, どの + noun: this book, that book",
+            "ここ, そこ, あそこ, どこ: here, there, over there, where",
+            "Question words: 何, だれ, いつ, いくら, どうして"
+          ],
+          "sections": [
+            {
+              "heading": "こ, そ, あ, ど",
+              "explanation": [
+                "Japanese points at things with four sets of words, by who they're close to:",
+                "• こ: near me. そ: near you. あ: away from both of us. ど: which?",
+                "• これ, それ, あれ stand alone: これは何ですか, \"what is this?\".",
+                "• この, その, あの need a noun after them: この本, \"this book\"."
+              ],
+              "examples": [
+                {"japanese": "これは何ですか。", "reading": "これ は なん です か。", "english": "What is this?"},
+                {"japanese": "その傘は私のです。", "reading": "その かさ は わたし の です。", "english": "That umbrella (by you) is mine."},
+                {"japanese": "あの人はだれですか。", "reading": "あの ひと は だれ です か。", "english": "Who is that person over there?"}
+              ]
+            },
+            {
+              "heading": "Places: ここ, そこ, あそこ, どこ",
+              "explanation": [
+                "The same pattern works for places: ここ (here), そこ (there, by you), あそこ (over there), どこ (where?)."
+              ],
+              "examples": [
+                {"japanese": "トイレはどこですか。", "reading": "といれ は どこ です か。", "english": "Where is the restroom?"},
+                {"japanese": "駅はあそこです。", "reading": "えき は あそこ です。", "english": "The station is over there."}
+              ]
+            },
+            {
+              "heading": "Question words",
+              "explanation": [
+                "The main question words are 何 (what), だれ (who), どこ (where), いつ (when), いくら (how much), and どうして (why).",
+                "• 何 is read なに, but なん before です and before counting words: 何ですか.",
+                "• A question word goes where the answer will go, so the word order doesn't change. End with か as usual."
+              ],
+              "examples": [
+                {"japanese": "誕生日はいつですか。", "reading": "たんじょうび は いつ です か。", "english": "When is your birthday?"},
+                {"japanese": "このシャツはいくらですか。", "reading": "この しゃつ は いくら です か。", "english": "How much is this shirt?"},
+                {"japanese": "どうして日本語を勉強しますか。", "reading": "どうして にほんご を べんきょう します か。", "english": "Why do you study Japanese?"}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "At a shop",
+            "lines": [
+              {"speaker": "Customer", "japanese": "すみません、これは何ですか。", "reading": "すみません、 これ は なん です か。", "english": "Excuse me, what is this?"},
+              {"speaker": "Clerk", "japanese": "それはお茶です。", "reading": "それ は おちゃ です。", "english": "That's tea."},
+              {"speaker": "Customer", "japanese": "いくらですか。", "reading": "いくら です か。", "english": "How much is it?"},
+              {"speaker": "Clerk", "japanese": "五百円です。", "reading": "ごひゃく えん です。", "english": "It's five hundred yen."},
+              {"speaker": "Customer", "japanese": "じゃあ、それをください。", "reading": "じゃあ、 それ を ください。", "english": "Then I'll take that, please."}
+            ]
+          },
+          "questions": [
+            {"prompt": "You're holding a pen. How do you say \"this pen\"?", "hint": "", "choices": ["このペン", "これペン", "そのペン", "どのペン"], "answer": 0,
+             "explanation": "この goes before a noun; これ stands alone."},
+            {"prompt": "トイレは＿ですか。", "hint": "Where is the restroom?", "choices": ["どこ", "だれ", "いつ", "何"], "answer": 0,
+             "explanation": "どこ asks \"where\"."},
+            {"prompt": "あの人は＿ですか。", "hint": "Who is that person?", "choices": ["だれ", "どこ", "いくら", "いつ"], "answer": 0,
+             "explanation": "だれ asks \"who\"."},
+            {"prompt": "Something is far from both you and the listener. Which word points to it?", "hint": "", "choices": ["あれ", "これ", "それ", "どれ"], "answer": 0,
+             "explanation": "あ words are for things away from both of you."},
+            {"prompt": "これは＿ですか。", "hint": "How much is this?", "choices": ["いくら", "どうして", "だれ", "どこ"], "answer": 0,
+             "explanation": "いくら asks \"how much\"."}
+          ],
+          "extraQuestions": [
+            {"prompt": "＿本はだれのですか。", "hint": "Whose is that book over there?", "choices": ["あの", "あれ", "あそこ", "どの"], "answer": 0,
+             "explanation": "あの goes before a noun; あれ stands alone."},
+            {"prompt": "駅は＿ですか。", "hint": "Where is the station?", "choices": ["どこ", "どれ", "どの", "だれ"], "answer": 0,
+             "explanation": "どこ asks \"where\"."},
+            {"prompt": "誕生日は＿ですか。", "hint": "When is your birthday?", "choices": ["いつ", "どこ", "なに", "だれ"], "answer": 0,
+             "explanation": "いつ asks \"when\"."},
+            {"prompt": "The listener is holding a bag. How do you say \"that bag\"?", "hint": "", "choices": ["そのかばん", "このかばん", "あのかばん", "それかばん"], "answer": 0,
+             "explanation": "そ words are for things near the listener, and その goes before a noun."},
+            {"prompt": "＿日本語を勉強しますか。", "hint": "Why do you study Japanese?", "choices": ["どうして", "いくら", "いつ", "どれ"], "answer": 0,
+             "explanation": "どうして asks \"why\"."}
+          ],
+          "writing": [
+            {"prompt": "Ask where the station is.",
+             "answer": {"japanese": "駅はどこですか。", "reading": "えき は どこ です か。", "english": "Where is the station?"}},
+            {"prompt": "Ask what the thing near the other person is.",
+             "answer": {"japanese": "それは何ですか。", "reading": "それ は なん です か。", "english": "What is that?"}}
+          ],
+          "links": [
+            {"title": "Tofugu: こそあど words", "url": "https://www.tofugu.com/japanese-grammar/kosoado/"},
+            {"title": "Tae Kim: The question marker", "url": "https://guidetojapanese.org/learn/grammar/question"}
+          ]
+        },
+        {
+          "id": "n5-05",
+          "title": "Verbs and the polite ます form",
+          "japaneseTitle": "動詞・ます",
+          "points": [
+            "The three verb groups: る verbs, う verbs, and the irregular する and 来る",
+            "ます: do, will do",
+            "ません: don't, won't",
+            "ました: did",
+            "ませんでした: didn't"
+          ],
+          "sections": [
+            {
+              "heading": "The three verb groups",
+              "explanation": [
+                "Every verb's dictionary form ends in an \"u\" sound. To make other forms you first need its stem, and that depends on its group:",
+                "• る verbs end in -iru or -eru. Drop the る: 食べる becomes 食べ, 見る becomes 見.",
+                "• う verbs change the last \"u\" sound to an \"i\" sound: 書く becomes 書き, 飲む becomes 飲み, 話す becomes 話し, 帰る becomes 帰り.",
+                "• Only two are irregular: する becomes し, and 来る becomes 来 (read き).",
+                "Watch out: a few verbs ending in -iru or -eru are う verbs, such as 帰る (go home), 入る (enter), 走る (run), and 知る (know)."
+              ],
+              "examples": [
+                {"japanese": "毎朝コーヒーを飲みます。", "reading": "まいあさ こーひー を のみます。", "english": "I drink coffee every morning."},
+                {"japanese": "手紙を書きます。", "reading": "てがみ を かきます。", "english": "I write a letter."},
+                {"japanese": "週末に掃除をします。", "reading": "しゅうまつ に そうじ を します。", "english": "I clean on the weekend."}
+              ]
+            },
+            {
+              "heading": "Four polite forms",
+              "explanation": [
+                "Add one of four endings to the stem:",
+                "• ます: do, or will do. Japanese uses the same form for now and the future.",
+                "• ません: don't, or won't.",
+                "• ました: did.",
+                "• ませんでした: didn't.",
+                "Time words like 今日 (today), 明日 (tomorrow), and 昨日 (yesterday) usually come near the start."
+              ],
+              "examples": [
+                {"japanese": "明日、映画を見ます。", "reading": "あした、 えいが を みます。", "english": "I'll watch a movie tomorrow."},
+                {"japanese": "お酒は飲みません。", "reading": "おさけ は のみません。", "english": "I don't drink alcohol."},
+                {"japanese": "昨日、友達に会いました。", "reading": "きのう、 ともだち に あいました。", "english": "I met a friend yesterday."},
+                {"japanese": "朝ご飯を食べませんでした。", "reading": "あさごはん を たべませんでした。", "english": "I didn't eat breakfast."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Talking about your day",
+            "lines": [
+              {"speaker": "Yui", "japanese": "毎朝何時に起きますか。", "reading": "まいあさ なんじ に おきます か。", "english": "What time do you get up every morning?"},
+              {"speaker": "Ken", "japanese": "六時に起きます。それから走ります。", "reading": "ろくじ に おきます。 それから はしります。", "english": "At six. Then I go for a run."},
+              {"speaker": "Yui", "japanese": "すごいですね。私は八時に起きます。", "reading": "すごい です ね。 わたし は はちじ に おきます。", "english": "Impressive. I get up at eight."},
+              {"speaker": "Ken", "japanese": "昨日は何をしましたか。", "reading": "きのう は なに を しました か。", "english": "What did you do yesterday?"},
+              {"speaker": "Yui", "japanese": "家で本を読みました。どこにも行きませんでした。", "reading": "いえ で ほん を よみました。 どこ に も いきませんでした。", "english": "I read a book at home. I didn't go anywhere."}
+            ]
+          },
+          "questions": [
+            {"prompt": "What is the polite form of 食べる (to eat)?", "hint": "", "choices": ["食べます", "食べります", "食べいます", "食べるます"], "answer": 0,
+             "explanation": "食べる is a る verb: drop る and add ます."},
+            {"prompt": "What is the polite form of 書く (to write)?", "hint": "", "choices": ["書きます", "書くます", "書けます", "書います"], "answer": 0,
+             "explanation": "書く is a う verb: く becomes き, then add ます."},
+            {"prompt": "昨日、映画を見＿。", "hint": "I watched a movie yesterday.", "choices": ["ました", "ます", "ません", "ませんでした"], "answer": 0,
+             "explanation": "ました is the polite past: did."},
+            {"prompt": "お酒は飲＿。", "hint": "I don't drink alcohol.", "choices": ["みません", "みました", "みます", "みませんでした"], "answer": 0,
+             "explanation": "ません is the polite \"don't\"."},
+            {"prompt": "Which verb is irregular?", "hint": "", "choices": ["する", "食べる", "飲む", "見る"], "answer": 0,
+             "explanation": "する and 来る are the only irregular verbs."}
+          ],
+          "extraQuestions": [
+            {"prompt": "What is the polite form of 飲む (to drink)?", "hint": "", "choices": ["飲みます", "飲むます", "飲めます", "飲います"], "answer": 0,
+             "explanation": "む becomes み, then add ます."},
+            {"prompt": "What is the polite form of 来る (to come)?", "hint": "", "choices": ["来ます", "来ります", "来るます", "来います"], "answer": 0,
+             "explanation": "来る is irregular: 来ます, read きます."},
+            {"prompt": "明日、学校に行き＿。", "hint": "I won't go to school tomorrow.", "choices": ["ません", "ました", "ます", "ませんでした"], "answer": 0,
+             "explanation": "ません is \"don't\" or \"won't\"."},
+            {"prompt": "Which verb is a う verb, even though it ends in -iru or -eru?", "hint": "", "choices": ["帰る", "食べる", "見る", "起きる"], "answer": 0,
+             "explanation": "帰る is a う verb: 帰ります, not 帰ます."},
+            {"prompt": "昨日は何も食べ＿。", "hint": "I didn't eat anything yesterday.", "choices": ["ませんでした", "ません", "ました", "ます"], "answer": 0,
+             "explanation": "ませんでした means \"didn't\"."}
+          ],
+          "writing": [
+            {"prompt": "Say what time you get up.",
+             "answer": {"japanese": "七時に起きます。", "reading": "しちじ に おきます。", "english": "I get up at seven."}},
+            {"prompt": "Say that you didn't study yesterday.",
+             "answer": {"japanese": "昨日は勉強しませんでした。", "reading": "きのう は べんきょう しませんでした。", "english": "I didn't study yesterday."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Verb basics", "url": "https://guidetojapanese.org/learn/grammar/verbs"},
+            {"title": "Tae Kim: Polite form", "url": "https://guidetojapanese.org/learn/grammar/polite"},
+            {"title": "Tofugu: The ます form", "url": "https://www.tofugu.com/japanese-grammar/masu/"}
+          ]
+        },
+        {
+          "id": "n5-06",
+          "title": "Plain forms: dictionary, ない, and た",
+          "japaneseTitle": "辞書形・ない形・た形",
+          "points": [
+            "Plain forms: for friends, and inside longer sentences",
+            "Dictionary form: do, will do",
+            "ない and なかった: don't, didn't",
+            "た: did",
+            "だ, じゃない, だった: the plain forms of です"
+          ],
+          "sections": [
+            {
+              "heading": "Why plain forms",
+              "explanation": [
+                "Each polite form has a plain (casual) partner. Use plain forms with friends and family, and inside longer sentences, where many later patterns need them.",
+                "The dictionary form is the plain \"do\" or \"will do\"."
+              ],
+              "examples": [
+                {"japanese": "明日、学校に行く。", "reading": "あした、 がっこう に いく。", "english": "I'm going to school tomorrow."},
+                {"japanese": "何を食べる？", "reading": "なに を たべる？", "english": "What are you going to eat?"}
+              ]
+            },
+            {
+              "heading": "ない: don't",
+              "explanation": [
+                "• る verbs: drop る and add ない. 食べる becomes 食べない.",
+                "• う verbs: change the last \"u\" sound to an \"a\" sound and add ない. 書く becomes 書かない, 飲む becomes 飲まない. A final う becomes わ: 買う becomes 買わない.",
+                "• する becomes しない, 来る becomes 来ない (read こない), and ある becomes just ない.",
+                "For \"didn't\", change ない to なかった."
+              ],
+              "examples": [
+                {"japanese": "肉は食べない。", "reading": "にく は たべない。", "english": "I don't eat meat."},
+                {"japanese": "今日は行かない。", "reading": "きょう は いかない。", "english": "I'm not going today."},
+                {"japanese": "昨日はテレビを見なかった。", "reading": "きのう は てれび を みなかった。", "english": "I didn't watch TV yesterday."}
+              ]
+            },
+            {
+              "heading": "た: did",
+              "explanation": [
+                "• る verbs: change る to た. 食べる becomes 食べた.",
+                "• う verbs change by their last sound: う, つ, る become った (買った, 待った, 帰った); む, ぶ, ぬ become んだ (読んだ, 遊んだ); く becomes いた (書いた); ぐ becomes いだ (泳いだ); す becomes した (話した).",
+                "• One exception: 行く becomes 行った.",
+                "• する becomes した, and 来る becomes 来た (read きた)."
+              ],
+              "examples": [
+                {"japanese": "昨日、ラーメンを食べた。", "reading": "きのう、 らーめん を たべた。", "english": "I ate ramen yesterday."},
+                {"japanese": "友達と話した。", "reading": "ともだち と はなした。", "english": "I talked with a friend."},
+                {"japanese": "本を読んだ。", "reading": "ほん を よんだ。", "english": "I read a book."}
+              ]
+            },
+            {
+              "heading": "Plain です: だ, じゃない, だった",
+              "explanation": [
+                "です has plain forms too: だ (is), じゃない (isn't), だった (was), じゃなかった (wasn't). In casual questions, だ is usually left out."
+              ],
+              "examples": [
+                {"japanese": "今日は休みだ。", "reading": "きょう は やすみ だ。", "english": "Today is a day off."},
+                {"japanese": "学生じゃない。", "reading": "がくせい じゃ ない。", "english": "I'm not a student."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Texting a friend (casual)",
+            "lines": [
+              {"speaker": "Ken", "japanese": "今日、何する？", "reading": "きょう、 なに する？", "english": "What are you doing today?"},
+              {"speaker": "Yui", "japanese": "何もしない。家にいる。", "reading": "なに も しない。 いえ に いる。", "english": "Nothing. I'm staying home."},
+              {"speaker": "Ken", "japanese": "昨日の宿題、した？", "reading": "きのう の しゅくだい、 した？", "english": "Did you do yesterday's homework?"},
+              {"speaker": "Yui", "japanese": "うん、もうした。", "reading": "うん、 もう した。", "english": "Yeah, I already did it."},
+              {"speaker": "Ken", "japanese": "すごい！僕はまだ。", "reading": "すごい！ ぼく は まだ。", "english": "Wow! I haven't yet."}
+            ]
+          },
+          "questions": [
+            {"prompt": "What is the ない form of 食べる?", "hint": "", "choices": ["食べない", "食べらない", "食べかない", "食べるない"], "answer": 0,
+             "explanation": "食べる is a る verb: drop る and add ない."},
+            {"prompt": "What is the ない form of 飲む?", "hint": "", "choices": ["飲まない", "飲みない", "飲むない", "飲めない"], "answer": 0,
+             "explanation": "む becomes ま, then add ない."},
+            {"prompt": "What is the た form of 行く?", "hint": "", "choices": ["行った", "行いた", "行きた", "行んだ"], "answer": 0,
+             "explanation": "行く is the exception: 行った."},
+            {"prompt": "What is the た form of 読む?", "hint": "", "choices": ["読んだ", "読みた", "読った", "読いた"], "answer": 0,
+             "explanation": "Verbs ending in む take んだ."},
+            {"prompt": "What is the casual way to say 学生じゃありません?", "hint": "", "choices": ["学生じゃない", "学生だった", "学生だ", "学生ない"], "answer": 0,
+             "explanation": "じゃない is the plain \"isn't\"."}
+          ],
+          "extraQuestions": [
+            {"prompt": "What is the ない form of 買う (to buy)?", "hint": "", "choices": ["買わない", "買あない", "買いない", "買うない"], "answer": 0,
+             "explanation": "A final う becomes わ: 買わない."},
+            {"prompt": "What is the た form of 書く (to write)?", "hint": "", "choices": ["書いた", "書った", "書きた", "書んだ"], "answer": 0,
+             "explanation": "く becomes いた."},
+            {"prompt": "What is the た form of する?", "hint": "", "choices": ["した", "すた", "しった", "すった"], "answer": 0,
+             "explanation": "する is irregular: した."},
+            {"prompt": "What is the ない form of 来る?", "hint": "", "choices": ["来ない", "来らない", "来るない", "来かない"], "answer": 0,
+             "explanation": "来る is irregular: 来ない, read こない."},
+            {"prompt": "What is the casual way to say 学生でした?", "hint": "", "choices": ["学生だった", "学生だ", "学生じゃない", "学生でしたか"], "answer": 0,
+             "explanation": "だった is the plain \"was\"."}
+          ],
+          "writing": [
+            {"prompt": "Tell a friend casually that you ate sushi yesterday.",
+             "answer": {"japanese": "昨日、寿司を食べた。", "reading": "きのう、 すし を たべた。", "english": "I ate sushi yesterday."}},
+            {"prompt": "Tell a friend casually that you're not going today.",
+             "answer": {"japanese": "今日は行かない。", "reading": "きょう は いかない。", "english": "I'm not going today."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Negative verbs", "url": "https://guidetojapanese.org/learn/grammar/negativeverbs"},
+            {"title": "Tae Kim: Past tense", "url": "https://guidetojapanese.org/learn/grammar/past_tense"}
+          ]
+        },
+        {
+          "id": "n5-07",
+          "title": "The て form",
+          "japaneseTitle": "て形",
+          "points": [
+            "Making the て form",
+            "〜て: doing one thing and then another",
+            "〜てください: please do",
+            "〜ている: doing right now, or a lasting state",
+            "〜てもいいですか and 〜てはいけません: may I, must not"
+          ],
+          "sections": [
+            {
+              "heading": "Making the て form",
+              "explanation": [
+                "The て form changes exactly like the た form, with て or で in place of た or だ: 食べて, 書いて, 読んで, 待って, 話して, 行って, して, 来て (read きて).",
+                "On its own it joins actions in order: \"do this, and then that\"."
+              ],
+              "examples": [
+                {"japanese": "朝起きて、シャワーを浴びます。", "reading": "あさ おきて、 しゃわー を あびます。", "english": "I get up in the morning and take a shower."},
+                {"japanese": "家に帰って、ご飯を食べました。", "reading": "いえ に かえって、 ごはん を たべました。", "english": "I went home and ate dinner."}
+              ]
+            },
+            {
+              "heading": "〜てください: please",
+              "explanation": [
+                "て form + ください asks someone politely to do something."
+              ],
+              "examples": [
+                {"japanese": "見てください。", "reading": "みて ください。", "english": "Please look."},
+                {"japanese": "ちょっと待ってください。", "reading": "ちょっと まって ください。", "english": "Please wait a moment."}
+              ]
+            },
+            {
+              "heading": "〜ている: doing now, or a lasting state",
+              "explanation": [
+                "て form + いる says something is happening right now, like English \"-ing\".",
+                "With some verbs it describes a lasting state instead: 住んでいる (live somewhere), 結婚している (be married), 知っている (know)."
+              ],
+              "examples": [
+                {"japanese": "今、本を読んでいます。", "reading": "いま、 ほん を よんで います。", "english": "I'm reading a book now."},
+                {"japanese": "東京に住んでいます。", "reading": "とうきょう に すんで います。", "english": "I live in Tokyo."}
+              ]
+            },
+            {
+              "heading": "May I, and must not",
+              "explanation": [
+                "• て form + もいいですか asks \"may I?\". Answer はい、いいですよ (yes, go ahead).",
+                "• て form + はいけません says \"you must not\". The は here is read \"wa\"."
+              ],
+              "examples": [
+                {"japanese": "写真を撮ってもいいですか。", "reading": "しゃしん を とって も いい です か。", "english": "May I take a photo?"},
+                {"japanese": "ここでたばこを吸ってはいけません。", "reading": "ここ で たばこ を すって は いけません。", "english": "You must not smoke here."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "In class",
+            "lines": [
+              {"speaker": "Teacher", "japanese": "教科書の十ページを開いてください。", "reading": "きょうかしょ の じゅっぺーじ を ひらいて ください。", "english": "Please open your textbook to page ten."},
+              {"speaker": "Student", "japanese": "すみません、トイレに行ってもいいですか。", "reading": "すみません、 といれ に いって も いい です か。", "english": "Excuse me, may I go to the restroom?"},
+              {"speaker": "Teacher", "japanese": "はい、いいですよ。", "reading": "はい、 いい です よ。", "english": "Yes, go ahead."},
+              {"speaker": "Teacher", "japanese": "授業中は携帯を使ってはいけませんよ。", "reading": "じゅぎょうちゅう は けいたい を つかって は いけません よ。", "english": "You mustn't use your phone during class."},
+              {"speaker": "Student", "japanese": "はい、わかりました。", "reading": "はい、 わかりました。", "english": "Yes, I understand."}
+            ]
+          },
+          "questions": [
+            {"prompt": "What is the て form of 書く?", "hint": "", "choices": ["書いて", "書って", "書きて", "書んで"], "answer": 0,
+             "explanation": "く becomes いて, just like the た form 書いた."},
+            {"prompt": "ちょっと待って＿。", "hint": "Please wait a moment.", "choices": ["ください", "います", "もいいですか", "はいけません"], "answer": 0,
+             "explanation": "て form + ください is a polite request."},
+            {"prompt": "今、ご飯を食べて＿。", "hint": "I'm eating now.", "choices": ["います", "ください", "もいいですか", "はいけません"], "answer": 0,
+             "explanation": "て form + います says it's happening now."},
+            {"prompt": "写真を撮って＿。", "hint": "May I take a photo?", "choices": ["もいいですか", "ください", "います", "はいけません"], "answer": 0,
+             "explanation": "て form + もいいですか asks for permission."},
+            {"prompt": "Which means \"I live in Osaka\"?", "hint": "", "choices": ["大阪に住んでいます。", "大阪に住んでください。", "大阪に住んでもいいですか。", "大阪に住んではいけません。"], "answer": 0,
+             "explanation": "住んでいる describes where someone lives."}
+          ],
+          "extraQuestions": [
+            {"prompt": "What is the て form of 飲む?", "hint": "", "choices": ["飲んで", "飲みて", "飲って", "飲いて"], "answer": 0,
+             "explanation": "Verbs ending in む take んで."},
+            {"prompt": "What is the て form of 行く?", "hint": "", "choices": ["行って", "行いて", "行きて", "行んで"], "answer": 0,
+             "explanation": "行く is the exception: 行って."},
+            {"prompt": "窓を開けて＿。", "hint": "Please open the window.", "choices": ["ください", "います", "もいいですか", "はいけません"], "answer": 0,
+             "explanation": "て form + ください is a polite request."},
+            {"prompt": "ここで写真を撮って＿。", "hint": "You must not take photos here.", "choices": ["はいけません", "ください", "います", "もいいです"], "answer": 0,
+             "explanation": "て form + はいけません means \"must not\"."},
+            {"prompt": "Which means \"I'm watching TV now\"?", "hint": "", "choices": ["今、テレビを見ています。", "今、テレビを見てください。", "今、テレビを見てもいいです。", "今、テレビを見てはいけません。"], "answer": 0,
+             "explanation": "て form + いる says it's happening now."}
+          ],
+          "writing": [
+            {"prompt": "Ask politely if you may sit here.",
+             "answer": {"japanese": "ここに座ってもいいですか。", "reading": "ここ に すわって も いい です か。", "english": "May I sit here?"}},
+            {"prompt": "Say that you are studying Japanese right now.",
+             "answer": {"japanese": "今、日本語を勉強しています。", "reading": "いま、 にほんご を べんきょう して います。", "english": "I'm studying Japanese right now."}}
+          ],
+          "links": [
+            {"title": "Tofugu: The て form", "url": "https://www.tofugu.com/japanese-grammar/te-form/"},
+            {"title": "Tae Kim: The te-form", "url": "https://guidetojapanese.org/learn/grammar/teform"},
+            {"title": "Tae Kim: Making requests", "url": "https://guidetojapanese.org/learn/grammar/requests"}
+          ]
+        },
+        {
+          "id": "n5-08",
+          "title": "い and な adjectives",
+          "japaneseTitle": "い形容詞・な形容詞",
+          "points": [
+            "い adjectives (高い, おいしい) and な adjectives (静か, 好き)",
+            "Adjectives before a noun: 高い車, 静かな町",
+            "Not, was, and wasn't",
+            "いい: the one irregular adjective",
+            "Joining adjectives: 安くておいしい, きれいで広い"
+          ],
+          "sections": [
+            {
+              "heading": "Two kinds of adjectives",
+              "explanation": [
+                "• い adjectives end in い and change their own ending: 高い (expensive, tall), おいしい (tasty).",
+                "• な adjectives work like nouns, and take な before a noun: 静かな町 (a quiet town).",
+                "A few な adjectives happen to end in い, such as きれい (pretty, clean) and 嫌い (disliked)."
+              ],
+              "examples": [
+                {"japanese": "このラーメンはおいしいです。", "reading": "この らーめん は おいしい です。", "english": "This ramen is tasty."},
+                {"japanese": "図書館は静かです。", "reading": "としょかん は しずか です。", "english": "The library is quiet."},
+                {"japanese": "静かな町に住んでいます。", "reading": "しずか な まち に すんで います。", "english": "I live in a quiet town."}
+              ]
+            },
+            {
+              "heading": "Not, was, and wasn't",
+              "explanation": [
+                "• い adjectives: 高い becomes 高くない (not), 高かった (was), 高くなかった (wasn't). Add です to be polite.",
+                "• な adjectives change like nouns: 静かじゃない, 静かだった, 静かじゃなかった.",
+                "• いい (good) is irregular: よくない, よかった, よくなかった."
+              ],
+              "examples": [
+                {"japanese": "この映画はおもしろくないです。", "reading": "この えいが は おもしろくない です。", "english": "This movie isn't interesting."},
+                {"japanese": "旅行は楽しかったです。", "reading": "りょこう は たのしかった です。", "english": "The trip was fun."},
+                {"japanese": "昨日は暇じゃなかったです。", "reading": "きのう は ひま じゃ なかった です。", "english": "I wasn't free yesterday."},
+                {"japanese": "天気がよかったです。", "reading": "てんき が よかった です。", "english": "The weather was good."}
+              ]
+            },
+            {
+              "heading": "Joining adjectives",
+              "explanation": [
+                "To say \"A and B\", change an い adjective's い to くて, or add で after a な adjective."
+              ],
+              "examples": [
+                {"japanese": "この店は安くておいしいです。", "reading": "この みせ は やすくて おいしい です。", "english": "This restaurant is cheap and tasty."},
+                {"japanese": "部屋はきれいで広いです。", "reading": "へや は きれい で ひろい です。", "english": "The room is clean and spacious."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Talking about a trip",
+            "lines": [
+              {"speaker": "Ken", "japanese": "京都はどうでしたか。", "reading": "きょうと は どう でした か。", "english": "How was Kyoto?"},
+              {"speaker": "Yui", "japanese": "とても楽しかったです。お寺がきれいでした。", "reading": "とても たのしかった です。 おてら が きれい でした。", "english": "It was really fun. The temples were beautiful."},
+              {"speaker": "Ken", "japanese": "天気はよかったですか。", "reading": "てんき は よかった です か。", "english": "Was the weather good?"},
+              {"speaker": "Yui", "japanese": "いいえ、あまりよくなかったです。でも、食べ物は安くておいしかったです。", "reading": "いいえ、 あまり よくなかった です。 でも、 たべもの は やすくて おいしかった です。", "english": "Not very. But the food was cheap and delicious."}
+            ]
+          },
+          "questions": [
+            {"prompt": "What is \"not expensive\" (from 高い)?", "hint": "", "choices": ["高くない", "高いじゃない", "高じゃない", "高かない"], "answer": 0,
+             "explanation": "い becomes くない."},
+            {"prompt": "What is \"was tasty\" (from おいしい)?", "hint": "", "choices": ["おいしかった", "おいしいでした", "おいしいだった", "おいしくた"], "answer": 0,
+             "explanation": "い becomes かった for the past."},
+            {"prompt": "静か＿町", "hint": "a quiet town", "choices": ["な", "い", "の", "く"], "answer": 0,
+             "explanation": "な adjectives take な before a noun."},
+            {"prompt": "What is \"was good\" (from いい)?", "hint": "", "choices": ["よかった", "いかった", "いいかった", "いいでした"], "answer": 0,
+             "explanation": "いい is irregular and changes from よい: よかった."},
+            {"prompt": "この店は安＿おいしいです。", "hint": "This restaurant is cheap and tasty.", "choices": ["くて", "いで", "くない", "かった"], "answer": 0,
+             "explanation": "い becomes くて to join adjectives."}
+          ],
+          "extraQuestions": [
+            {"prompt": "What is \"wasn't expensive\" (from 高い)?", "hint": "", "choices": ["高くなかった", "高いじゃなかった", "高かったない", "高くないだった"], "answer": 0,
+             "explanation": "い becomes くなかった."},
+            {"prompt": "きれい＿部屋", "hint": "a clean room", "choices": ["な", "い", "の", "く"], "answer": 0,
+             "explanation": "きれい is a な adjective, even though it ends in い."},
+            {"prompt": "What is \"not good\" (from いい)?", "hint": "", "choices": ["よくない", "いくない", "いいくない", "いいじゃない"], "answer": 0,
+             "explanation": "いい changes from よい: よくない."},
+            {"prompt": "このカメラは小さ＿軽いです。", "hint": "This camera is small and light.", "choices": ["くて", "いで", "くない", "かった"], "answer": 0,
+             "explanation": "い becomes くて to join adjectives."},
+            {"prompt": "Which means \"The town was quiet\"?", "hint": "", "choices": ["町は静かでした。", "町は静かかったです。", "町は静くなかったです。", "町は静かいでした。"], "answer": 0,
+             "explanation": "静か is a な adjective, so its past is like a noun's: 静かでした."}
+          ],
+          "writing": [
+            {"prompt": "Say that your town is quiet.",
+             "answer": {"japanese": "私の町は静かです。", "reading": "わたし の まち は しずか です。", "english": "My town is quiet."}},
+            {"prompt": "Say that yesterday's test was difficult.",
+             "answer": {"japanese": "昨日のテストは難しかったです。", "reading": "きのう の てすと は むずかしかった です。", "english": "Yesterday's test was difficult."}}
+          ],
+          "links": [
+            {"title": "Tofugu: い adjectives", "url": "https://www.tofugu.com/japanese-grammar/i-adjective/"},
+            {"title": "Tofugu: な adjectives", "url": "https://www.tofugu.com/japanese-grammar/na-adjective/"},
+            {"title": "Tae Kim: Adjectives", "url": "https://guidetojapanese.org/learn/grammar/adjectives"}
+          ]
+        },
+        {
+          "id": "n5-09",
+          "title": "There is, wanting, and inviting",
+          "japaneseTitle": "ある・いる・たい・ましょう",
+          "points": [
+            "ある and いる: there is, to have",
+            "〜たい: want to do",
+            "ほしい: want a thing",
+            "〜ませんか: would you like to",
+            "〜ましょう and 〜ましょうか: let's, shall I"
+          ],
+          "sections": [
+            {
+              "heading": "ある and いる",
+              "explanation": [
+                "Both mean \"there is\" or \"to have\": ある for things and plants, いる for people and animals.",
+                "The pattern is: place に, thing が, あります or います. The negatives are ありません and いません."
+              ],
+              "examples": [
+                {"japanese": "机の上に本があります。", "reading": "つくえ の うえ に ほん が あります。", "english": "There's a book on the desk."},
+                {"japanese": "公園に子どもがいます。", "reading": "こうえん に こども が います。", "english": "There are children in the park."},
+                {"japanese": "私は兄弟が二人います。", "reading": "わたし は きょうだい が ふたり います。", "english": "I have two siblings."}
+              ]
+            },
+            {
+              "heading": "Wanting",
+              "explanation": [
+                "• Verb stem + たい means \"want to\": 食べたい, 行きたい. It then changes like an い adjective: 行きたくない (don't want to go), 行きたかった (wanted to go).",
+                "• For wanting a thing, use ほしい: 新しい靴がほしい.",
+                "Both are about your own wishes. You can ask others with か, but don't state what someone else wants."
+              ],
+              "examples": [
+                {"japanese": "日本に行きたいです。", "reading": "にほん に いきたい です。", "english": "I want to go to Japan."},
+                {"japanese": "何が食べたいですか。", "reading": "なに が たべたい です か。", "english": "What do you want to eat?"},
+                {"japanese": "新しい靴がほしいです。", "reading": "あたらしい くつ が ほしい です。", "english": "I want new shoes."}
+              ]
+            },
+            {
+              "heading": "Inviting and suggesting",
+              "explanation": [
+                "• Stem + ませんか is a polite invitation: \"would you like to...?\"",
+                "• Stem + ましょう means \"let's\", and ましょうか means \"shall we?\" or \"shall I?\"."
+              ],
+              "examples": [
+                {"japanese": "一緒に昼ご飯を食べませんか。", "reading": "いっしょ に ひるごはん を たべません か。", "english": "Would you like to have lunch together?"},
+                {"japanese": "はい、食べましょう。", "reading": "はい、 たべましょう。", "english": "Sure, let's eat."},
+                {"japanese": "窓を開けましょうか。", "reading": "まど を あけましょう か。", "english": "Shall I open the window?"}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Making plans",
+            "lines": [
+              {"speaker": "Ken", "japanese": "週末、一緒に映画を見ませんか。", "reading": "しゅうまつ、 いっしょ に えいが を みません か。", "english": "Would you like to see a movie together this weekend?"},
+              {"speaker": "Yui", "japanese": "いいですね。何が見たいですか。", "reading": "いい です ね。 なに が みたい です か。", "english": "Sounds good. What do you want to see?"},
+              {"speaker": "Ken", "japanese": "アニメの映画が見たいです。駅の近くに映画館があります。", "reading": "あにめ の えいが が みたい です。 えき の ちかく に えいがかん が あります。", "english": "I want to see an anime movie. There's a cinema near the station."},
+              {"speaker": "Yui", "japanese": "じゃあ、土曜日に行きましょう。", "reading": "じゃあ、 どようび に いきましょう。", "english": "Then let's go on Saturday."}
+            ]
+          },
+          "questions": [
+            {"prompt": "公園に犬が＿。", "hint": "There's a dog in the park.", "choices": ["います", "あります", "いきます", "ほしいです"], "answer": 0,
+             "explanation": "Animals take いる."},
+            {"prompt": "机の上にペンが＿。", "hint": "There's a pen on the desk.", "choices": ["あります", "います", "ありたい", "いましょう"], "answer": 0,
+             "explanation": "Things take ある."},
+            {"prompt": "日本に行き＿です。", "hint": "I want to go to Japan.", "choices": ["たい", "ましょう", "ません", "ほしい"], "answer": 0,
+             "explanation": "Stem + たい means \"want to\"."},
+            {"prompt": "一緒に食べ＿か。", "hint": "Would you like to eat together?", "choices": ["ません", "ます", "たい", "ほしい"], "answer": 0,
+             "explanation": "ませんか is a polite invitation."},
+            {"prompt": "Which means \"I want a new phone\"?", "hint": "", "choices": ["新しい携帯がほしいです。", "新しい携帯がいます。", "新しい携帯が行きたいです。", "新しい携帯がありましょう。"], "answer": 0,
+             "explanation": "ほしい is for wanting a thing."}
+          ],
+          "extraQuestions": [
+            {"prompt": "教室に先生が＿。", "hint": "The teacher is in the classroom.", "choices": ["います", "あります", "いきます", "ほしいです"], "answer": 0,
+             "explanation": "People take いる."},
+            {"prompt": "冷蔵庫に牛乳が＿。", "hint": "There's milk in the fridge.", "choices": ["あります", "います", "ありましょう", "いたい"], "answer": 0,
+             "explanation": "Things take ある."},
+            {"prompt": "映画が見＿です。", "hint": "I want to watch a movie.", "choices": ["たい", "ほしい", "ません", "ましょう"], "answer": 0,
+             "explanation": "ます stem + たい means \"want to\"."},
+            {"prompt": "一緒に帰り＿。", "hint": "Let's go home together.", "choices": ["ましょう", "たい", "ません", "ほしい"], "answer": 0,
+             "explanation": "ます stem + ましょう means \"let's\"."},
+            {"prompt": "Which is a polite invitation: \"Would you like to go to a cafe?\"", "hint": "", "choices": ["カフェに行きませんか。", "カフェに行きたいです。", "カフェに行きません。", "カフェがほしいです。"], "answer": 0,
+             "explanation": "ませんか invites someone politely."}
+          ],
+          "writing": [
+            {"prompt": "Invite someone to have coffee together.",
+             "answer": {"japanese": "一緒にコーヒーを飲みませんか。", "reading": "いっしょ に こーひー を のみません か。", "english": "Would you like to have coffee together?"}},
+            {"prompt": "Say that you want to go to the sea this weekend.",
+             "answer": {"japanese": "週末、海に行きたいです。", "reading": "しゅうまつ、 うみ に いきたい です。", "english": "I want to go to the sea this weekend."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Expressing desire", "url": "https://guidetojapanese.org/learn/grammar/desire"},
+            {"title": "JLPT Sensei: All N5 grammar points", "url": "https://jlptsensei.com/jlpt-n5-grammar-list/"}
+          ]
+        },
+        {
+          "id": "n5-10",
+          "title": "Joining ideas and comparing",
+          "japaneseTitle": "から・が・より",
+          "points": [
+            "から: because, so",
+            "が and けど: but",
+            "前に and 後で: before, after",
+            "より and のほうが: more than",
+            "いちばん: the most"
+          ],
+          "sections": [
+            {
+              "heading": "Because: から",
+              "explanation": [
+                "Put the reason first, then から, then what follows from it: \"(reason) so (result)\". The reason can be polite or plain."
+              ],
+              "examples": [
+                {"japanese": "雨ですから、家にいます。", "reading": "あめ です から、 いえ に います。", "english": "It's raining, so I'm staying home."},
+                {"japanese": "時間がないから、タクシーで行く。", "reading": "じかん が ない から、 たくしー で いく。", "english": "I don't have time, so I'll take a taxi."}
+              ]
+            },
+            {
+              "heading": "But: が and けど",
+              "explanation": [
+                "が and けど join two sentences with \"but\". が sounds a little more formal, けど more casual. (This が is a different word from the subject marker.)"
+              ],
+              "examples": [
+                {"japanese": "この本は難しいですが、おもしろいです。", "reading": "この ほん は むずかしい です が、 おもしろい です。", "english": "This book is hard, but interesting."},
+                {"japanese": "行きたいけど、時間がない。", "reading": "いきたい けど、 じかん が ない。", "english": "I want to go, but I don't have time."}
+              ]
+            },
+            {
+              "heading": "Before and after",
+              "explanation": [
+                "• Dictionary form + 前に: before doing something. Noun + の前に: before something.",
+                "• た form + 後で: after doing something. Noun + の後で: after something."
+              ],
+              "examples": [
+                {"japanese": "寝る前に本を読みます。", "reading": "ねる まえ に ほん を よみます。", "english": "I read before going to bed."},
+                {"japanese": "授業の後で、友達と話しました。", "reading": "じゅぎょう の あと で、 ともだち と はなしました。", "english": "After class, I talked with a friend."}
+              ]
+            },
+            {
+              "heading": "Comparing",
+              "explanation": [
+                "• A は B より (adjective): A is more (adjective) than B.",
+                "• To ask \"which is more...?\": A と B と、どちらが (adjective) ですか. Answer with A のほうが (adjective) です.",
+                "• For \"the most\": (group) の中で A がいちばん (adjective) です."
+              ],
+              "examples": [
+                {"japanese": "東京は大阪より大きいです。", "reading": "とうきょう は おおさか より おおきい です。", "english": "Tokyo is bigger than Osaka."},
+                {"japanese": "犬と猫と、どちらが好きですか。", "reading": "いぬ と ねこ と、 どちら が すき です か。", "english": "Which do you like more, dogs or cats?"},
+                {"japanese": "猫のほうが好きです。", "reading": "ねこ の ほう が すき です。", "english": "I like cats more."},
+                {"japanese": "果物の中でりんごがいちばん好きです。", "reading": "くだもの の なか で りんご が いちばん すき です。", "english": "Of all fruits, I like apples the most."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Choosing where to eat",
+            "lines": [
+              {"speaker": "Yui", "japanese": "ラーメンとすしと、どちらがいいですか。", "reading": "らーめん と すし と、 どちら が いい です か。", "english": "Which would you rather have, ramen or sushi?"},
+              {"speaker": "Ken", "japanese": "すしのほうがいいです。でも、高いです。", "reading": "すし の ほう が いい です。 でも、 たかい です。", "english": "I'd rather have sushi. But it's expensive."},
+              {"speaker": "Yui", "japanese": "じゃあ、ラーメンにしましょう。駅の近くの店がいちばんおいしいですよ。", "reading": "じゃあ、 らーめん に しましょう。 えき の ちかく の みせ が いちばん おいしい です よ。", "english": "Then let's go with ramen. The place near the station is the best."},
+              {"speaker": "Ken", "japanese": "いいですね。食べる前に、ちょっと散歩しませんか。", "reading": "いい です ね。 たべる まえ に、 ちょっと さんぽ しません か。", "english": "Sounds good. Want to take a short walk before we eat?"}
+            ]
+          },
+          "questions": [
+            {"prompt": "雨です＿、家にいます。", "hint": "It's raining, so I'll stay home.", "choices": ["から", "けど", "より", "まで"], "answer": 0,
+             "explanation": "から gives the reason."},
+            {"prompt": "高いです＿、おいしいです。", "hint": "It's expensive, but tasty.", "choices": ["が", "から", "より", "で"], "answer": 0,
+             "explanation": "が joins two sentences with \"but\"."},
+            {"prompt": "東京は大阪＿大きいです。", "hint": "Tokyo is bigger than Osaka.", "choices": ["より", "から", "ほう", "まで"], "answer": 0,
+             "explanation": "より means \"than\"."},
+            {"prompt": "寝る＿に本を読みます。", "hint": "I read before going to bed.", "choices": ["前", "後", "中", "上"], "answer": 0,
+             "explanation": "Dictionary form + 前に means \"before\"."},
+            {"prompt": "Which means \"I like summer the most\"?", "hint": "", "choices": ["夏がいちばん好きです。", "夏より好きです。", "夏のほうが好きです。", "夏から好きです。"], "answer": 0,
+             "explanation": "いちばん means \"the most\"; のほうが only compares two things."}
+          ],
+          "extraQuestions": [
+            {"prompt": "お腹が空いた＿、何か食べます。", "hint": "I'm hungry, so I'll eat something.", "choices": ["から", "けど", "より", "まで"], "answer": 0,
+             "explanation": "から gives the reason."},
+            {"prompt": "この部屋は狭いです＿、明るいです。", "hint": "This room is small, but bright.", "choices": ["が", "から", "より", "と"], "answer": 0,
+             "explanation": "が joins two sentences with \"but\"."},
+            {"prompt": "ご飯を食べた＿で、散歩します。", "hint": "After eating, I'll take a walk.", "choices": ["後", "前", "中", "上"], "answer": 0,
+             "explanation": "た form + 後で means \"after\"."},
+            {"prompt": "日本語と英語と、どちら＿難しいですか。", "hint": "Which is harder, Japanese or English?", "choices": ["が", "を", "は", "も"], "answer": 0,
+             "explanation": "どちら is a question word, so it takes が."},
+            {"prompt": "クラス＿中で、ケンさんがいちばん背が高いです。", "hint": "In the class, Ken is the tallest.", "choices": ["の", "が", "で", "に"], "answer": 0,
+             "explanation": "The pattern is (group) の中で."}
+          ],
+          "writing": [
+            {"prompt": "Say that you're tired, so you'll go home.",
+             "answer": {"japanese": "疲れましたから、帰ります。", "reading": "つかれました から、 かえります。", "english": "I'm tired, so I'll go home."}},
+            {"prompt": "Say that cats are cuter than dogs.",
+             "answer": {"japanese": "猫は犬よりかわいいです。", "reading": "ねこ は いぬ より かわいい です。", "english": "Cats are cuter than dogs."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Compound sentences", "url": "https://guidetojapanese.org/learn/grammar/compound"},
+            {"title": "Tae Kim: Comparisons", "url": "https://guidetojapanese.org/learn/grammar/comparison"}
+          ]
+        }
+      ]
+    },
+    {
+      "level": "N4",
+      "title": "Basic conversation",
+      "description": "Everyday conversation: experiences, plans, abilities, favors, conditions, advice, and polite requests.",
+      "lessons": [
+        {
+          "id": "n4-01",
+          "title": "Experiences, lists of actions, and while",
+          "japaneseTitle": "たことがある・たり・ながら",
+          "buildsOn": [
+            {"lesson": "n5-06", "note": "Uses the た form from N5 lesson 6"},
+            {"lesson": "n5-05", "note": "Uses the ます stem from N5 lesson 5"}
+          ],
+          "points": [
+            "〜たことがある: have done (an experience)",
+            "〜たことがない: have never done",
+            "〜たり〜たりする: do things like A and B",
+            "〜ながら: while doing"
+          ],
+          "sections": [
+            {
+              "heading": "Experiences: 〜たことがある",
+              "explanation": [
+                "た form + ことがあります says you have done something at some point in your life.",
+                "• For \"have never\", use ことがありません (casual: ことがない).",
+                "• To ask \"have you ever...?\", add か: 〜たことがありますか."
+              ],
+              "examples": [
+                {"japanese": "日本に行ったことがあります。", "reading": "にほん に いった こと が あります。", "english": "I've been to Japan."},
+                {"japanese": "すしを食べたことがありますか。", "reading": "すし を たべた こと が あります か。", "english": "Have you ever eaten sushi?"},
+                {"japanese": "富士山に登ったことがありません。", "reading": "ふじさん に のぼった こと が ありません。", "english": "I've never climbed Mount Fuji."}
+              ]
+            },
+            {
+              "heading": "A few of many things: 〜たり〜たりする",
+              "explanation": [
+                "Aたり Bたりします means \"I do things like A and B\": a couple of examples from a longer list.",
+                "Make each たり from the た form, and put the tense on する at the end: したりしました for the past."
+              ],
+              "examples": [
+                {"japanese": "週末は映画を見たり、買い物をしたりします。", "reading": "しゅうまつ は えいが を みたり、 かいもの を したり します。", "english": "On weekends I do things like watch movies and go shopping."},
+                {"japanese": "昨日は掃除したり洗濯したりしました。", "reading": "きのう は そうじ したり せんたく したり しました。", "english": "Yesterday I cleaned, did laundry, and so on."}
+              ]
+            },
+            {
+              "heading": "While: 〜ながら",
+              "explanation": [
+                "ます stem + ながら means \"while doing\". The main action goes at the end, and the ながら action happens alongside it."
+              ],
+              "examples": [
+                {"japanese": "音楽を聞きながら勉強します。", "reading": "おんがく を ききながら べんきょう します。", "english": "I study while listening to music."},
+                {"japanese": "テレビを見ながらご飯を食べました。", "reading": "てれび を みながら ごはん を たべました。", "english": "I ate dinner while watching TV."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Talking about travel",
+            "lines": [
+              {"speaker": "Yui", "japanese": "外国に行ったことがありますか。", "reading": "がいこく に いった こと が あります か。", "english": "Have you ever been abroad?"},
+              {"speaker": "Ken", "japanese": "はい、韓国に行ったことがあります。", "reading": "はい、 かんこく に いった こと が あります。", "english": "Yes, I've been to Korea."},
+              {"speaker": "Yui", "japanese": "韓国で何をしましたか。", "reading": "かんこく で なに を しました か。", "english": "What did you do there?"},
+              {"speaker": "Ken", "japanese": "料理を食べたり、お寺を見たりしました。", "reading": "りょうり を たべたり、 おてら を みたり しました。", "english": "I ate the food, saw temples, and so on."},
+              {"speaker": "Yui", "japanese": "いいですね。私はまだ行ったことがありません。", "reading": "いい です ね。 わたし は まだ いった こと が ありません。", "english": "Nice. I've never been yet."}
+            ]
+          },
+          "questions": [
+            {"prompt": "日本に行った＿があります。", "hint": "I've been to Japan.", "choices": ["こと", "もの", "ながら", "たり"], "answer": 0,
+             "explanation": "た form + ことがある talks about an experience."},
+            {"prompt": "Which means \"I've never eaten natto\"?", "hint": "", "choices": ["納豆を食べたことがありません。", "納豆を食べたりしません。", "納豆を食べながらありません。", "納豆を食べることがあります。"], "answer": 0,
+             "explanation": "た form + ことがありません means \"have never\"."},
+            {"prompt": "映画を見＿、本を読んだりします。", "hint": "I do things like watch movies and read books.", "choices": ["たり", "ながら", "たら", "たこと"], "answer": 0,
+             "explanation": "Both actions take たり: 見たり、読んだり."},
+            {"prompt": "音楽を聞き＿勉強します。", "hint": "I study while listening to music.", "choices": ["ながら", "たり", "たこと", "たら"], "answer": 0,
+             "explanation": "ます stem + ながら means \"while\"."},
+            {"prompt": "In 〜たり〜たりする, where does the past tense go?", "hint": "", "choices": ["On する at the end", "On the first たり", "On every verb", "Nowhere"], "answer": 0,
+             "explanation": "The たり forms stay the same; する at the end shows the tense: したりしました."}
+          ],
+          "extraQuestions": [
+            {"prompt": "北海道に行った＿がありますか。", "hint": "Have you ever been to Hokkaido?", "choices": ["こと", "もの", "とき", "ながら"], "answer": 0,
+             "explanation": "た form + ことがある asks about an experience."},
+            {"prompt": "日曜日は掃除をし＿、料理をしたりします。", "hint": "On Sundays I do things like clean and cook.", "choices": ["たり", "ながら", "たら", "て"], "answer": 0,
+             "explanation": "Both actions take たり."},
+            {"prompt": "コーヒーを飲み＿新聞を読みます。", "hint": "I read the newspaper while drinking coffee.", "choices": ["ながら", "たり", "たこと", "ても"], "answer": 0,
+             "explanation": "ます stem + ながら means \"while\"."},
+            {"prompt": "Which means \"I've never seen snow\"?", "hint": "", "choices": ["雪を見たことがありません。", "雪を見たりしません。", "雪を見ながらありません。", "雪を見たことがあります。"], "answer": 0,
+             "explanation": "ことがありません means \"have never\"."},
+            {"prompt": "In a sentence with 〜ながら, which action goes at the end?", "hint": "", "choices": ["The main action", "The ながら action", "Either one", "Neither"], "answer": 0,
+             "explanation": "The ながら action comes first; the main action ends the sentence."}
+          ],
+          "writing": [
+            {"prompt": "Say that you have eaten ramen in Japan.",
+             "answer": {"japanese": "日本でラーメンを食べたことがあります。", "reading": "にほん で らーめん を たべた こと が あります。", "english": "I've eaten ramen in Japan."}},
+            {"prompt": "Say that on weekends you do things like play games and sleep.",
+             "answer": {"japanese": "週末はゲームをしたり寝たりします。", "reading": "しゅうまつ は げーむ を したり ねたり します。", "english": "On weekends I do things like play games and sleep."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Generic nouns (こと and ところ)", "url": "https://guidetojapanese.org/learn/grammar/genericnouns"},
+            {"title": "JLPT Sensei: All N4 grammar points", "url": "https://jlptsensei.com/jlpt-n4-grammar-list/"}
+          ]
+        },
+        {
+          "id": "n4-02",
+          "title": "Can do: the potential form",
+          "japaneseTitle": "可能形",
+          "buildsOn": [
+            {"lesson": "n5-05", "note": "Uses the verb groups from N5 lesson 5"}
+          ],
+          "points": [
+            "る verbs: 食べる becomes 食べられる",
+            "う verbs: 書く becomes 書ける, 話す becomes 話せる",
+            "できる: the \"can\" of する",
+            "〜ことができる: another way to say \"can\"",
+            "が instead of を with \"can\""
+          ],
+          "sections": [
+            {
+              "heading": "Making the potential form",
+              "explanation": [
+                "• る verbs: change る to られる. 食べる becomes 食べられる. (In casual speech you'll also hear 食べれる.)",
+                "• う verbs: change the last \"u\" sound to an \"e\" sound and add る. 書く becomes 書ける, 飲む becomes 飲める, 買う becomes 買える.",
+                "• する becomes できる, and 来る becomes 来られる (read こられる).",
+                "The new verb is a る verb itself: 書けます, 書けない, 書けた."
+              ],
+              "examples": [
+                {"japanese": "漢字が読めます。", "reading": "かんじ が よめます。", "english": "I can read kanji."},
+                {"japanese": "明日は来られますか。", "reading": "あした は こられます か。", "english": "Can you come tomorrow?"},
+                {"japanese": "辛い料理は食べられません。", "reading": "からい りょうり は たべられません。", "english": "I can't eat spicy food."}
+              ]
+            },
+            {
+              "heading": "〜ことができる and できる",
+              "explanation": [
+                "Dictionary form + ことができる also means \"can\". It sounds a little more formal.",
+                "With a noun, just use ができる: 料理ができる, \"can cook\"."
+              ],
+              "examples": [
+                {"japanese": "私は泳ぐことができます。", "reading": "わたし は およぐ こと が できます。", "english": "I can swim."},
+                {"japanese": "父は料理ができます。", "reading": "ちち は りょうり が できます。", "english": "My father can cook."}
+              ]
+            },
+            {
+              "heading": "が with \"can\"",
+              "explanation": [
+                "With the potential form, the thing you can do usually takes が instead of を: 日本語が話せます. You'll hear を too, but が is the safe choice."
+              ],
+              "examples": [
+                {"japanese": "日本語が少し話せます。", "reading": "にほんご が すこし はなせます。", "english": "I can speak a little Japanese."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "At a restaurant",
+            "lines": [
+              {"speaker": "Ken", "japanese": "辛い物は食べられますか。", "reading": "からい もの は たべられます か。", "english": "Can you eat spicy food?"},
+              {"speaker": "Yui", "japanese": "少し食べられます。", "reading": "すこし たべられます。", "english": "A little."},
+              {"speaker": "Ken", "japanese": "このカレー、すごく辛いですよ。", "reading": "この かれー、 すごく からい です よ。", "english": "This curry is really spicy."},
+              {"speaker": "Yui", "japanese": "じゃあ、無理です。日本語のメニューは読めますか。", "reading": "じゃあ、 むり です。 にほんご の めにゅー は よめます か。", "english": "Then I can't. Can you read the Japanese menu?"},
+              {"speaker": "Ken", "japanese": "はい、読めます。何が食べたいですか。", "reading": "はい、 よめます。 なに が たべたい です か。", "english": "Yes, I can. What do you want to eat?"}
+            ]
+          },
+          "questions": [
+            {"prompt": "What is the potential form of 書く?", "hint": "", "choices": ["書ける", "書かれる", "書きる", "書けれる"], "answer": 0,
+             "explanation": "く becomes け, then add る."},
+            {"prompt": "What is the potential form of 食べる?", "hint": "", "choices": ["食べられる", "食べける", "食べさせる", "食べらる"], "answer": 0,
+             "explanation": "る verbs change る to られる."},
+            {"prompt": "What is the potential form of する?", "hint": "", "choices": ["できる", "しれる", "される", "すれる"], "answer": 0,
+             "explanation": "する becomes できる."},
+            {"prompt": "日本語＿話せます。", "hint": "I can speak Japanese.", "choices": ["が", "で", "に", "と"], "answer": 0,
+             "explanation": "With \"can\", the thing usually takes が."},
+            {"prompt": "泳ぐこと＿できます。", "hint": "I can swim.", "choices": ["が", "を", "に", "で"], "answer": 0,
+             "explanation": "The pattern is ことができる."}
+          ],
+          "extraQuestions": [
+            {"prompt": "What is the potential form of 話す?", "hint": "", "choices": ["話せる", "話される", "話しる", "話すれる"], "answer": 0,
+             "explanation": "す becomes せ, then add る."},
+            {"prompt": "What is the potential form of 来る?", "hint": "", "choices": ["来られる", "来される", "来させる", "来けれる"], "answer": 0,
+             "explanation": "来る becomes 来られる, read こられる."},
+            {"prompt": "ピアノ＿弾けます。", "hint": "I can play the piano.", "choices": ["が", "に", "で", "と"], "answer": 0,
+             "explanation": "With \"can\", the thing usually takes が."},
+            {"prompt": "Which means \"I can't swim\"?", "hint": "", "choices": ["泳げません。", "泳ぎません。", "泳がれません。", "泳がせません。"], "answer": 0,
+             "explanation": "泳げる is \"can swim\"; 泳ぎません just means \"I don't swim\"."},
+            {"prompt": "日本語を話すこと＿できます。", "hint": "I can speak Japanese.", "choices": ["が", "を", "に", "で"], "answer": 0,
+             "explanation": "The pattern is ことができる."}
+          ],
+          "writing": [
+            {"prompt": "Say that you can read hiragana.",
+             "answer": {"japanese": "ひらがなが読めます。", "reading": "ひらがな が よめます。", "english": "I can read hiragana."}},
+            {"prompt": "Say that you can't come tomorrow.",
+             "answer": {"japanese": "明日は来られません。", "reading": "あした は こられません。", "english": "I can't come tomorrow."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Potential form", "url": "https://guidetojapanese.org/learn/grammar/potential"}
+          ]
+        },
+        {
+          "id": "n4-03",
+          "title": "Giving and receiving",
+          "japaneseTitle": "あげる・くれる・もらう",
+          "buildsOn": [
+            {"lesson": "n5-07", "note": "Uses the て form from N5 lesson 7"}
+          ],
+          "points": [
+            "あげる: give (to someone else)",
+            "くれる: give (to me or my family)",
+            "もらう: receive",
+            "〜てあげる, 〜てくれる, 〜てもらう: doing something as a favor"
+          ],
+          "sections": [
+            {
+              "heading": "Giving and receiving things",
+              "explanation": [
+                "Japanese has different verbs for giving depending on direction:",
+                "• あげる: I (or someone) give to someone else. 私は友達にあげる.",
+                "• くれる: someone gives to me or my family. 友達が私にくれる.",
+                "• もらう: I receive from someone. The giver takes に (or から)."
+              ],
+              "examples": [
+                {"japanese": "私は友達にプレゼントをあげました。", "reading": "わたし は ともだち に ぷれぜんと を あげました。", "english": "I gave my friend a present."},
+                {"japanese": "友達が私に本をくれました。", "reading": "ともだち が わたし に ほん を くれました。", "english": "My friend gave me a book."},
+                {"japanese": "私は友達に花をもらいました。", "reading": "わたし は ともだち に はな を もらいました。", "english": "I got flowers from my friend."}
+              ]
+            },
+            {
+              "heading": "Favors: 〜てあげる, 〜てくれる, 〜てもらう",
+              "explanation": [
+                "Put the same verbs after a て form to talk about doing something for someone.",
+                "• 〜てくれる: someone did something for me (and I'm grateful).",
+                "• 〜てもらう: I had someone do something for me.",
+                "• 〜てあげる: I did something for someone. Saying this to their face can sound like showing off, so use it about others."
+              ],
+              "examples": [
+                {"japanese": "母が料理を作ってくれました。", "reading": "はは が りょうり を つくって くれました。", "english": "My mom made food for me."},
+                {"japanese": "友達に宿題を手伝ってもらいました。", "reading": "ともだち に しゅくだい を てつだって もらいました。", "english": "I had a friend help me with my homework."},
+                {"japanese": "弟に本を読んであげました。", "reading": "おとうと に ほん を よんで あげました。", "english": "I read a book to my little brother."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Talking about a birthday",
+            "lines": [
+              {"speaker": "Yui", "japanese": "その時計、すてきですね。", "reading": "その とけい、 すてき です ね。", "english": "That watch is nice."},
+              {"speaker": "Ken", "japanese": "ありがとう。誕生日に姉がくれました。", "reading": "ありがとう。 たんじょうび に あね が くれました。", "english": "Thanks. My older sister gave it to me for my birthday."},
+              {"speaker": "Yui", "japanese": "いいですね。私は誕生日に友達にケーキを作ってもらいました。", "reading": "いい です ね。 わたし は たんじょうび に ともだち に けーき を つくって もらいました。", "english": "Nice. On my birthday, a friend made me a cake."},
+              {"speaker": "Ken", "japanese": "優しい友達ですね。", "reading": "やさしい ともだち です ね。", "english": "What a kind friend."}
+            ]
+          },
+          "questions": [
+            {"prompt": "友達が私に本を＿。", "hint": "My friend gave me a book.", "choices": ["くれました", "あげました", "もらいました", "ください"], "answer": 0,
+             "explanation": "Giving to me uses くれる."},
+            {"prompt": "私は弟にゲームを＿。", "hint": "I gave my little brother a game.", "choices": ["あげました", "くれました", "もらいました", "ください"], "answer": 0,
+             "explanation": "Giving from me to someone else uses あげる."},
+            {"prompt": "私は先生に辞書を＿。", "hint": "I got a dictionary from the teacher.", "choices": ["もらいました", "くれました", "あげました", "ください"], "answer": 0,
+             "explanation": "Receiving uses もらう, with the giver taking に."},
+            {"prompt": "母が弁当を作って＿。", "hint": "My mom made me a lunch box.", "choices": ["くれました", "あげました", "もらいました", "いました"], "answer": 0,
+             "explanation": "Someone doing a favor for me uses 〜てくれる."},
+            {"prompt": "友達に手伝って＿。", "hint": "I had a friend help me.", "choices": ["もらいました", "くれました", "あげました", "ください"], "answer": 0,
+             "explanation": "Having someone do something for me uses 〜てもらう."}
+          ],
+          "extraQuestions": [
+            {"prompt": "姉が私にセーターを＿。", "hint": "My older sister gave me a sweater.", "choices": ["くれました", "あげました", "もらいました", "ください"], "answer": 0,
+             "explanation": "Giving to me uses くれる."},
+            {"prompt": "私は友達にお菓子を＿。", "hint": "I gave my friend some sweets.", "choices": ["あげました", "くれました", "もらいました", "ください"], "answer": 0,
+             "explanation": "Giving from me uses あげる."},
+            {"prompt": "私は先輩にノートを貸して＿。", "hint": "I had an older student lend me their notes.", "choices": ["もらいました", "くれました", "あげました", "いました"], "answer": 0,
+             "explanation": "Having someone do something for me uses 〜てもらう."},
+            {"prompt": "田中さんが駅まで送って＿。", "hint": "Tanaka-san took me to the station.", "choices": ["くれました", "あげました", "もらいました", "おきました"], "answer": 0,
+             "explanation": "Someone doing a favor for me uses 〜てくれる."},
+            {"prompt": "Which verb is used when someone gives something to you?", "hint": "", "choices": ["くれる", "あげる", "もらう", "おく"], "answer": 0,
+             "explanation": "くれる is giving toward me or my family."}
+          ],
+          "writing": [
+            {"prompt": "Say that your friend gave you a present.",
+             "answer": {"japanese": "友達がプレゼントをくれました。", "reading": "ともだち が ぷれぜんと を くれました。", "english": "My friend gave me a present."}},
+            {"prompt": "Say that you had a friend teach you Japanese.",
+             "answer": {"japanese": "友達に日本語を教えてもらいました。", "reading": "ともだち に にほんご を おしえて もらいました。", "english": "I had a friend teach me Japanese."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Giving and receiving", "url": "https://guidetojapanese.org/learn/grammar/favors"}
+          ]
+        },
+        {
+          "id": "n4-04",
+          "title": "Plans, intentions, and trying",
+          "japaneseTitle": "意向形・つもり・てみる",
+          "buildsOn": [
+            {"lesson": "n5-09", "note": "Builds on ましょう from N5 lesson 9"},
+            {"lesson": "n5-07", "note": "Uses the て form from N5 lesson 7"}
+          ],
+          "points": [
+            "The volitional form: 行こう, the casual \"let's\"",
+            "〜ようと思う: I'm thinking of doing",
+            "〜つもり: I intend to",
+            "〜予定: it's scheduled",
+            "〜てみる: try doing and see"
+          ],
+          "sections": [
+            {
+              "heading": "The volitional form: casual \"let's\"",
+              "explanation": [
+                "This is the casual partner of ましょう.",
+                "• る verbs: change る to よう. 食べる becomes 食べよう.",
+                "• う verbs: change the last \"u\" sound to an \"o\" sound and add う. 行く becomes 行こう, 飲む becomes 飲もう, 帰る becomes 帰ろう.",
+                "• する becomes しよう, and 来る becomes 来よう (read こよう)."
+              ],
+              "examples": [
+                {"japanese": "一緒に帰ろう。", "reading": "いっしょ に かえろう。", "english": "Let's go home together."},
+                {"japanese": "何を食べよう。", "reading": "なに を たべよう。", "english": "What should I eat?"}
+              ]
+            },
+            {
+              "heading": "〜ようと思う: thinking of doing",
+              "explanation": [
+                "Volitional form + と思います means \"I'm thinking of doing\". と思っています sounds like a plan you've had for a while."
+              ],
+              "examples": [
+                {"japanese": "来年、日本に留学しようと思います。", "reading": "らいねん、 にほん に りゅうがく しよう と おもいます。", "english": "I'm thinking of studying abroad in Japan next year."},
+                {"japanese": "今日は早く寝ようと思っています。", "reading": "きょう は はやく ねよう と おもって います。", "english": "I'm planning to go to bed early today."}
+              ]
+            },
+            {
+              "heading": "つもり and 予定",
+              "explanation": [
+                "• Dictionary form + つもりです: I intend to. ない form + つもりです: I don't intend to.",
+                "• Dictionary form or noun の + 予定です: it's scheduled, a fixed plan."
+              ],
+              "examples": [
+                {"japanese": "夏休みに国へ帰るつもりです。", "reading": "なつやすみ に くに へ かえる つもり です。", "english": "I intend to go back to my country over summer break."},
+                {"japanese": "会議は三時からの予定です。", "reading": "かいぎ は さんじ から の よてい です。", "english": "The meeting is scheduled from three."}
+              ]
+            },
+            {
+              "heading": "〜てみる: try and see",
+              "explanation": [
+                "て form + みる means \"try doing it and see how it goes\"."
+              ],
+              "examples": [
+                {"japanese": "この服を着てみてもいいですか。", "reading": "この ふく を きて みて も いい です か。", "english": "May I try on these clothes?"},
+                {"japanese": "日本の料理を作ってみました。", "reading": "にほん の りょうり を つくって みました。", "english": "I tried making Japanese food."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Plans for next year",
+            "lines": [
+              {"speaker": "Ken", "japanese": "来年、何をするつもりですか。", "reading": "らいねん、 なに を する つもり です か。", "english": "What do you plan to do next year?"},
+              {"speaker": "Yui", "japanese": "日本で働こうと思っています。", "reading": "にほん で はたらこう と おもって います。", "english": "I'm thinking of working in Japan."},
+              {"speaker": "Ken", "japanese": "すごい！もう仕事を探してみましたか。", "reading": "すごい！ もう しごと を さがして みました か。", "english": "Wow! Have you tried looking for a job yet?"},
+              {"speaker": "Yui", "japanese": "まだです。来月、東京へ行く予定です。", "reading": "まだ です。 らいげつ、 とうきょう へ いく よてい です。", "english": "Not yet. I'm scheduled to go to Tokyo next month."}
+            ]
+          },
+          "questions": [
+            {"prompt": "What is the volitional form of 飲む?", "hint": "", "choices": ["飲もう", "飲みよう", "飲むう", "飲めよう"], "answer": 0,
+             "explanation": "む becomes も, then add う."},
+            {"prompt": "What is the volitional form of 食べる?", "hint": "", "choices": ["食べよう", "食べろう", "食べおう", "食べるよう"], "answer": 0,
+             "explanation": "る verbs change る to よう."},
+            {"prompt": "日本に行こう＿思います。", "hint": "I'm thinking of going to Japan.", "choices": ["と", "を", "に", "が"], "answer": 0,
+             "explanation": "The pattern is volitional + と思う."},
+            {"prompt": "明日は休む＿です。", "hint": "I intend to rest tomorrow.", "choices": ["つもり", "こと", "ながら", "たり"], "answer": 0,
+             "explanation": "Dictionary form + つもりです means \"I intend to\"."},
+            {"prompt": "このケーキを食べて＿。", "hint": "I'll try eating this cake.", "choices": ["みます", "あります", "おきます", "しまいます"], "answer": 0,
+             "explanation": "て form + みる means \"try doing\"."}
+          ],
+          "extraQuestions": [
+            {"prompt": "What is the volitional form of 帰る (to go home)?", "hint": "", "choices": ["帰ろう", "帰よう", "帰るよう", "帰りよう"], "answer": 0,
+             "explanation": "帰る is a う verb: る becomes ろ, then add う."},
+            {"prompt": "What is the volitional form of する?", "hint": "", "choices": ["しよう", "すろう", "しおう", "するよう"], "answer": 0,
+             "explanation": "する becomes しよう."},
+            {"prompt": "週末は家で休もう＿思っています。", "hint": "I'm planning to rest at home this weekend.", "choices": ["と", "を", "に", "で"], "answer": 0,
+             "explanation": "The pattern is volitional + と思う."},
+            {"prompt": "来年、車を買う＿です。", "hint": "I intend to buy a car next year.", "choices": ["つもり", "こと", "たり", "ながら"], "answer": 0,
+             "explanation": "Dictionary form + つもりです means \"I intend to\"."},
+            {"prompt": "この靴を履いて＿いいですか。", "hint": "May I try on these shoes?", "choices": ["みても", "おいても", "しまっても", "あっても"], "answer": 0,
+             "explanation": "てみる means \"try\", and てもいいですか asks permission."}
+          ],
+          "writing": [
+            {"prompt": "Say that you're thinking of studying Japanese every day.",
+             "answer": {"japanese": "毎日日本語を勉強しようと思います。", "reading": "まいにち にほんご を べんきょう しよう と おもいます。", "english": "I'm thinking of studying Japanese every day."}},
+            {"prompt": "Suggest to a friend, casually, that you eat together.",
+             "answer": {"japanese": "一緒に食べよう。", "reading": "いっしょ に たべよう。", "english": "Let's eat together."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Expressing desire and suggestions", "url": "https://guidetojapanese.org/learn/grammar/desire"},
+            {"title": "Tae Kim: Trying something out", "url": "https://guidetojapanese.org/learn/grammar/try"}
+          ]
+        },
+        {
+          "id": "n4-05",
+          "title": "If and when: conditionals",
+          "japaneseTitle": "たら・ば・と・なら",
+          "buildsOn": [
+            {"lesson": "n5-06", "note": "Uses the た form from N5 lesson 6"},
+            {"lesson": "n5-08", "note": "Uses adjectives from N5 lesson 8"}
+          ],
+          "points": [
+            "〜たら: if, or when (the most useful one)",
+            "〜ば: if (focusing on the condition)",
+            "〜と: whenever, naturally",
+            "〜なら: if that's the case"
+          ],
+          "sections": [
+            {
+              "heading": "〜たら: if, or when",
+              "explanation": [
+                "Add ら to the た form: 降ったら, 着いたら. It means \"if\" or \"when (once)\", and works in almost every situation.",
+                "Adjectives too: 安かったら (if it's cheap), 暇だったら (if you're free)."
+              ],
+              "examples": [
+                {"japanese": "雨が降ったら、行きません。", "reading": "あめ が ふったら、 いきません。", "english": "If it rains, I won't go."},
+                {"japanese": "家に着いたら、電話してください。", "reading": "いえ に ついたら、 でんわ して ください。", "english": "Call me when you get home."}
+              ]
+            },
+            {
+              "heading": "〜ば: if",
+              "explanation": [
+                "• Verbs: change the last \"u\" sound to an \"e\" sound and add ば. 行く becomes 行けば, 食べる becomes 食べれば.",
+                "• い adjectives: change い to ければ. 安い becomes 安ければ.",
+                "ば focuses on what's needed for the result: \"if you just do A, B will happen\"."
+              ],
+              "examples": [
+                {"japanese": "急げば間に合います。", "reading": "いそげば まにあいます。", "english": "If you hurry, you'll make it."},
+                {"japanese": "安ければ買います。", "reading": "やすければ かいます。", "english": "I'll buy it if it's cheap."}
+              ]
+            },
+            {
+              "heading": "〜と: whenever",
+              "explanation": [
+                "Dictionary form + と means \"whenever A happens, B naturally follows\": machines, nature, directions.",
+                "Don't put a request or a wish after と."
+              ],
+              "examples": [
+                {"japanese": "このボタンを押すと、ドアが開きます。", "reading": "この ぼたん を おす と、 どあ が あきます。", "english": "When you press this button, the door opens."},
+                {"japanese": "春になると、桜が咲きます。", "reading": "はる に なる と、 さくら が さきます。", "english": "When spring comes, the cherry blossoms bloom."}
+              ]
+            },
+            {
+              "heading": "〜なら: if that's the case",
+              "explanation": [
+                "なら responds to something just said or decided: \"if you're going to Kyoto, then...\". It often gives advice.",
+                "When you're not sure which one to use, たら is usually fine."
+              ],
+              "examples": [
+                {"japanese": "京都に行くなら、お寺を見てください。", "reading": "きょうと に いく なら、 おてら を みて ください。", "english": "If you're going to Kyoto, be sure to see the temples."},
+                {"japanese": "すしなら、あの店がいいですよ。", "reading": "すし なら、 あの みせ が いい です よ。", "english": "If it's sushi you want, that place is good."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Weekend plans and the weather",
+            "lines": [
+              {"speaker": "Yui", "japanese": "明日、晴れたら、海に行きませんか。", "reading": "あした、 はれたら、 うみ に いきません か。", "english": "If it's sunny tomorrow, want to go to the beach?"},
+              {"speaker": "Ken", "japanese": "いいですね。でも、雨が降ったら？", "reading": "いい です ね。 でも、 あめ が ふったら？", "english": "Sounds good. But what if it rains?"},
+              {"speaker": "Yui", "japanese": "雨なら、映画を見ましょう。", "reading": "あめ なら、 えいが を みましょう。", "english": "If it rains, let's watch a movie."},
+              {"speaker": "Ken", "japanese": "駅の近くの映画館なら、早く行けば安いですよ。", "reading": "えき の ちかく の えいがかん なら、 はやく いけば やすい です よ。", "english": "At the cinema near the station, it's cheap if you go early."}
+            ]
+          },
+          "questions": [
+            {"prompt": "雨が降っ＿、行きません。", "hint": "If it rains, I won't go.", "choices": ["たら", "ながら", "たり", "て"], "answer": 0,
+             "explanation": "た form + ら means \"if\"."},
+            {"prompt": "What is the ば form of 行く?", "hint": "", "choices": ["行けば", "行くば", "行きば", "行かば"], "answer": 0,
+             "explanation": "く becomes け, then add ば."},
+            {"prompt": "このボタンを押す＿、ドアが開きます。", "hint": "When you press this button, the door opens.", "choices": ["と", "ば", "ながら", "たり"], "answer": 0,
+             "explanation": "Dictionary form + と: whenever A, B naturally happens."},
+            {"prompt": "京都に行く＿、お寺を見てください。", "hint": "If you're going to Kyoto, see the temples.", "choices": ["なら", "と", "ば", "たら"], "answer": 0,
+             "explanation": "なら responds to a plan and gives advice; と can't be followed by a request."},
+            {"prompt": "What is the ば form of 安い?", "hint": "", "choices": ["安ければ", "安いば", "安くば", "安かれば"], "answer": 0,
+             "explanation": "い adjectives change い to ければ."}
+          ],
+          "extraQuestions": [
+            {"prompt": "駅に着い＿、電話してください。", "hint": "Call me when you get to the station.", "choices": ["たら", "ながら", "たり", "ても"], "answer": 0,
+             "explanation": "た form + ら means \"when (once)\"."},
+            {"prompt": "What is the ば form of 食べる?", "hint": "", "choices": ["食べれば", "食べば", "食べるば", "食べけば"], "answer": 0,
+             "explanation": "る becomes れ, then add ば."},
+            {"prompt": "右に曲がる＿、銀行があります。", "hint": "When you turn right, there's a bank.", "choices": ["と", "なら", "ながら", "たり"], "answer": 0,
+             "explanation": "Dictionary form + と is used for directions: do A and you'll find B."},
+            {"prompt": "東京に行く＿、浅草がいいですよ。", "hint": "If you're going to Tokyo, Asakusa is a good place.", "choices": ["なら", "ながら", "たり", "つもり"], "answer": 0,
+             "explanation": "なら responds to someone's plan with advice."},
+            {"prompt": "時間が＿、映画を見ます。", "hint": "If I have time, I'll watch a movie.", "choices": ["あれば", "あるば", "あったば", "ありば"], "answer": 0,
+             "explanation": "ある becomes あれば."}
+          ],
+          "writing": [
+            {"prompt": "Say that you'll call when you get home.",
+             "answer": {"japanese": "家に着いたら、電話します。", "reading": "いえ に ついたら、 でんわ します。", "english": "I'll call when I get home."}},
+            {"prompt": "Say that if you have time, you'll read a book.",
+             "answer": {"japanese": "時間があれば、本を読みます。", "reading": "じかん が あれば、 ほん を よみます。", "english": "If I have time, I'll read a book."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Conditionals", "url": "https://guidetojapanese.org/learn/grammar/conditionals"}
+          ]
+        },
+        {
+          "id": "n4-06",
+          "title": "Must, don't have to, and should",
+          "japaneseTitle": "なければならない・ほうがいい",
+          "buildsOn": [
+            {"lesson": "n5-06", "note": "Uses the ない form from N5 lesson 6"},
+            {"lesson": "n5-07", "note": "Builds on 〜てもいい from N5 lesson 7"}
+          ],
+          "points": [
+            "〜なければなりません: must",
+            "〜なきゃ: must (casual)",
+            "〜なくてもいい: don't have to",
+            "〜たほうがいい: should",
+            "〜ないほうがいい: shouldn't"
+          ],
+          "sections": [
+            {
+              "heading": "Must",
+              "explanation": [
+                "Change the ない form's ない to なければなりません (or なければいけません): \"must\". Literally, \"if you don't, it won't do\".",
+                "With friends, shorten it to なきゃ: 行かなきゃ, \"I've got to go\"."
+              ],
+              "examples": [
+                {"japanese": "明日は早く起きなければなりません。", "reading": "あした は はやく おきなければ なりません。", "english": "I have to get up early tomorrow."},
+                {"japanese": "薬を飲まなければいけません。", "reading": "くすり を のまなければ いけません。", "english": "I have to take medicine."},
+                {"japanese": "もう帰らなきゃ。", "reading": "もう かえらなきゃ。", "english": "I've got to go home now."}
+              ]
+            },
+            {
+              "heading": "Don't have to",
+              "explanation": [
+                "Change ない to なくてもいいです: \"it's fine not to\"."
+              ],
+              "examples": [
+                {"japanese": "明日は来なくてもいいです。", "reading": "あした は こなくて も いい です。", "english": "You don't have to come tomorrow."},
+                {"japanese": "靴を脱がなくてもいいですよ。", "reading": "くつ を ぬがなくて も いい です よ。", "english": "You don't need to take off your shoes."}
+              ]
+            },
+            {
+              "heading": "Should and shouldn't",
+              "explanation": [
+                "• た form + ほうがいいです: you should (it'd be better to).",
+                "• ない form + ほうがいいです: you shouldn't."
+              ],
+              "examples": [
+                {"japanese": "少し休んだほうがいいですよ。", "reading": "すこし やすんだ ほう が いい です よ。", "english": "You should rest a little."},
+                {"japanese": "夜遅く食べないほうがいいです。", "reading": "よる おそく たべない ほう が いい です。", "english": "You shouldn't eat late at night."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Feeling sick",
+            "lines": [
+              {"speaker": "Ken", "japanese": "顔色が悪いですね。大丈夫ですか。", "reading": "かおいろ が わるい です ね。 だいじょうぶ です か。", "english": "You look pale. Are you OK?"},
+              {"speaker": "Yui", "japanese": "頭が痛いです。でも、レポートを書かなければなりません。", "reading": "あたま が いたい です。 でも、 れぽーと を かかなければ なりません。", "english": "My head hurts. But I have to write a report."},
+              {"speaker": "Ken", "japanese": "今日は休んだほうがいいですよ。", "reading": "きょう は やすんだ ほう が いい です よ。", "english": "You should rest today."},
+              {"speaker": "Yui", "japanese": "レポートは来週までです。今日は書かなくてもいいです。", "reading": "れぽーと は らいしゅう まで です。 きょう は かかなくて も いい です。", "english": "The report is due next week. I don't have to write it today."},
+              {"speaker": "Ken", "japanese": "じゃあ、早く帰って寝たほうがいいですよ。", "reading": "じゃあ、 はやく かえって ねた ほう が いい です よ。", "english": "Then you should go home early and sleep."}
+            ]
+          },
+          "questions": [
+            {"prompt": "明日は働か＿なりません。", "hint": "I have to work tomorrow.", "choices": ["なければ", "なくても", "ないほうが", "なかったら"], "answer": 0,
+             "explanation": "なければなりません means \"must\"."},
+            {"prompt": "来＿もいいです。", "hint": "You don't have to come.", "choices": ["なくて", "なければ", "ないで", "ないほう"], "answer": 0,
+             "explanation": "なくてもいい means \"don't have to\"."},
+            {"prompt": "早く寝た＿がいいです。", "hint": "You should go to bed early.", "choices": ["ほう", "こと", "もの", "とき"], "answer": 0,
+             "explanation": "た form + ほうがいい means \"should\"."},
+            {"prompt": "What is the casual way to say 行かなければなりません?", "hint": "", "choices": ["行かなきゃ", "行かなくて", "行かないほう", "行かなかった"], "answer": 0,
+             "explanation": "なきゃ is the casual \"must\"."},
+            {"prompt": "Which means \"You shouldn't go alone\"?", "hint": "", "choices": ["一人で行かないほうがいいです。", "一人で行かなければなりません。", "一人で行かなくてもいいです。", "一人で行ったことがあります。"], "answer": 0,
+             "explanation": "ない form + ほうがいい means \"shouldn't\"."}
+          ],
+          "extraQuestions": [
+            {"prompt": "毎日薬を飲ま＿なりません。", "hint": "I have to take medicine every day.", "choices": ["なければ", "なくても", "ないほうが", "なかったら"], "answer": 0,
+             "explanation": "なければなりません means \"must\"."},
+            {"prompt": "明日は学校に行か＿もいいです。", "hint": "You don't have to go to school tomorrow.", "choices": ["なくて", "なければ", "ないで", "なきゃ"], "answer": 0,
+             "explanation": "なくてもいい means \"don't have to\"."},
+            {"prompt": "風邪のときは、休んだ＿がいいです。", "hint": "When you have a cold, you should rest.", "choices": ["ほう", "こと", "もの", "ため"], "answer": 0,
+             "explanation": "た form + ほうがいい means \"should\"."},
+            {"prompt": "Which means \"You shouldn't drink coffee at night\"?", "hint": "", "choices": ["夜、コーヒーを飲まないほうがいいです。", "夜、コーヒーを飲まなければなりません。", "夜、コーヒーを飲まなくてもいいです。", "夜、コーヒーを飲んだことがあります。"], "answer": 0,
+             "explanation": "ない form + ほうがいい means \"shouldn't\"."},
+            {"prompt": "What does 宿題をしなきゃ。 mean?", "hint": "", "choices": ["I've got to do my homework.", "I don't have to do my homework.", "I did my homework.", "I shouldn't do my homework."], "answer": 0,
+             "explanation": "なきゃ is the casual \"must\"."}
+          ],
+          "writing": [
+            {"prompt": "Say that you have to study today.",
+             "answer": {"japanese": "今日は勉強しなければなりません。", "reading": "きょう は べんきょう しなければ なりません。", "english": "I have to study today."}},
+            {"prompt": "Tell someone they should drink water.",
+             "answer": {"japanese": "水を飲んだほうがいいですよ。", "reading": "みず を のんだ ほう が いい です よ。", "english": "You should drink some water."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Must, and don't have to", "url": "https://guidetojapanese.org/learn/grammar/must"}
+          ]
+        },
+        {
+          "id": "n4-07",
+          "title": "Changes and finished actions",
+          "japaneseTitle": "なる・てしまう・ておく",
+          "buildsOn": [
+            {"lesson": "n5-08", "note": "Uses adjectives from N5 lesson 8"},
+            {"lesson": "n5-07", "note": "Uses the て form from N5 lesson 7"}
+          ],
+          "points": [
+            "〜くなる and 〜になる: become",
+            "〜ようになる: come to, become able to",
+            "〜てしまう: do completely, or by accident",
+            "〜ておく: do in advance",
+            "〜てある: has been done, and stays that way"
+          ],
+          "sections": [
+            {
+              "heading": "Becoming: なる",
+              "explanation": [
+                "• い adjectives: change い to く and add なる. 寒い becomes 寒くなる, \"get cold\".",
+                "• な adjectives and nouns: add になる. 静かになる, 医者になる.",
+                "• Dictionary form + ようになる: come to do, or become able to do."
+              ],
+              "examples": [
+                {"japanese": "寒くなりました。", "reading": "さむく なりました。", "english": "It's gotten cold."},
+                {"japanese": "将来、医者になりたいです。", "reading": "しょうらい、 いしゃ に なりたい です。", "english": "I want to become a doctor someday."},
+                {"japanese": "日本語が話せるようになりました。", "reading": "にほんご が はなせる よう に なりました。", "english": "I've become able to speak Japanese."}
+              ]
+            },
+            {
+              "heading": "〜てしまう: completely, or oops",
+              "explanation": [
+                "て form + しまう means the action is completely finished, or that it happened by accident and you regret it.",
+                "In casual speech it shortens to ちゃう: 忘れちゃった."
+              ],
+              "examples": [
+                {"japanese": "宿題を全部やってしまいました。", "reading": "しゅくだい を ぜんぶ やって しまいました。", "english": "I finished all my homework."},
+                {"japanese": "財布を忘れてしまいました。", "reading": "さいふ を わすれて しまいました。", "english": "I forgot my wallet (oops)."}
+              ]
+            },
+            {
+              "heading": "〜ておく: in advance",
+              "explanation": [
+                "て form + おく means doing something ahead of time, to be ready, or leaving something as it is."
+              ],
+              "examples": [
+                {"japanese": "パーティーの前に飲み物を買っておきます。", "reading": "ぱーてぃー の まえ に のみもの を かって おきます。", "english": "I'll buy drinks before the party."},
+                {"japanese": "窓を開けておいてください。", "reading": "まど を あけて おいて ください。", "english": "Please leave the window open."}
+              ]
+            },
+            {
+              "heading": "〜てある: it's been done",
+              "explanation": [
+                "て form + ある says something was done (usually on purpose) and is still that way. The thing takes が."
+              ],
+              "examples": [
+                {"japanese": "壁に絵がかけてあります。", "reading": "かべ に え が かけて あります。", "english": "A picture has been hung on the wall."},
+                {"japanese": "名前が書いてあります。", "reading": "なまえ が かいて あります。", "english": "A name is written on it."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Before guests arrive",
+            "lines": [
+              {"speaker": "Yui", "japanese": "部屋はもう掃除しておきましたか。", "reading": "へや は もう そうじ して おきました か。", "english": "Did you clean the room already?"},
+              {"speaker": "Ken", "japanese": "はい。飲み物も冷蔵庫に入れてあります。", "reading": "はい。 のみもの も れいぞうこ に いれて あります。", "english": "Yes. The drinks are in the fridge too."},
+              {"speaker": "Yui", "japanese": "ありがとう。あ、ケーキを忘れてしまいました！", "reading": "ありがとう。 あ、 けーき を わすれて しまいました！", "english": "Thanks. Oh no, I forgot the cake!"},
+              {"speaker": "Ken", "japanese": "大丈夫ですよ。暗くなる前に買いに行きましょう。", "reading": "だいじょうぶ です よ。 くらく なる まえ に かい に いきましょう。", "english": "It's fine. Let's go buy one before it gets dark."}
+            ]
+          },
+          "questions": [
+            {"prompt": "寒＿なりました。", "hint": "It got cold.", "choices": ["く", "に", "な", "で"], "answer": 0,
+             "explanation": "い adjectives become く before なる."},
+            {"prompt": "医者＿なりたいです。", "hint": "I want to become a doctor.", "choices": ["に", "く", "が", "を"], "answer": 0,
+             "explanation": "Nouns take に before なる."},
+            {"prompt": "財布を忘れて＿。", "hint": "I (accidentally) forgot my wallet.", "choices": ["しまいました", "おきました", "ありました", "みました"], "answer": 0,
+             "explanation": "てしまう shows an accident or regret."},
+            {"prompt": "旅行の前にホテルを予約して＿。", "hint": "I'll book a hotel before the trip.", "choices": ["おきます", "しまいます", "あります", "います"], "answer": 0,
+             "explanation": "ておく means doing something in advance."},
+            {"prompt": "Which means \"It's written on the board\"?", "hint": "", "choices": ["黒板に書いてあります。", "黒板に書いておきます。", "黒板に書いてしまいます。", "黒板に書くことがあります。"], "answer": 0,
+             "explanation": "てある describes something that has been done and stays."}
+          ],
+          "extraQuestions": [
+            {"prompt": "暗＿なりました。", "hint": "It got dark.", "choices": ["く", "に", "な", "で"], "answer": 0,
+             "explanation": "い adjectives become く before なる."},
+            {"prompt": "弟は背が高く＿。", "hint": "My little brother got taller.", "choices": ["なりました", "しました", "ありました", "おきました"], "answer": 0,
+             "explanation": "〜くなる means \"become\"."},
+            {"prompt": "電車で寝て＿。", "hint": "I (accidentally) fell asleep on the train.", "choices": ["しまいました", "おきました", "ありました", "みました"], "answer": 0,
+             "explanation": "てしまう shows an accident or regret."},
+            {"prompt": "旅行の前に、地図を調べて＿。", "hint": "I'll look up the map before the trip.", "choices": ["おきます", "しまいます", "あります", "います"], "answer": 0,
+             "explanation": "ておく means doing something in advance."},
+            {"prompt": "Which means \"The door has been left open\"?", "hint": "", "choices": ["ドアが開けてあります。", "ドアを開けておきます。", "ドアを開けてしまいます。", "ドアを開けたことがあります。"], "answer": 0,
+             "explanation": "てある describes something done on purpose that stays that way."}
+          ],
+          "writing": [
+            {"prompt": "Say that it has gotten hot.",
+             "answer": {"japanese": "暑くなりました。", "reading": "あつく なりました。", "english": "It's gotten hot."}},
+            {"prompt": "Say that you'll check the train times in advance.",
+             "answer": {"japanese": "電車の時間を調べておきます。", "reading": "でんしゃ の じかん を しらべて おきます。", "english": "I'll check the train times in advance."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: The te-form", "url": "https://guidetojapanese.org/learn/grammar/teform"},
+            {"title": "JLPT Sensei: All N4 grammar points", "url": "https://jlptsensei.com/jlpt-n4-grammar-list/"}
+          ]
+        },
+        {
+          "id": "n4-08",
+          "title": "Looks like, seems, and I heard",
+          "japaneseTitle": "そう・らしい・みたい",
+          "buildsOn": [
+            {"lesson": "n5-08", "note": "Uses adjectives from N5 lesson 8"},
+            {"lesson": "n5-06", "note": "Uses plain forms from N5 lesson 6"}
+          ],
+          "points": [
+            "〜そう: looks like (from how it looks)",
+            "〜そうだ: I heard that",
+            "〜みたい and 〜ようだ: it seems",
+            "〜らしい: apparently"
+          ],
+          "sections": [
+            {
+              "heading": "Looks like: 〜そう",
+              "explanation": [
+                "• い adjectives: drop い and add そう. おいしい becomes おいしそう. いい becomes よさそう.",
+                "• な adjectives: add そう. 元気そう.",
+                "• Verbs: ます stem + そう means \"looks like it's about to\". 降りそう."
+              ],
+              "examples": [
+                {"japanese": "このケーキはおいしそうですね。", "reading": "この けーき は おいしそう です ね。", "english": "This cake looks delicious."},
+                {"japanese": "雨が降りそうです。", "reading": "あめ が ふりそう です。", "english": "It looks like it's going to rain."},
+                {"japanese": "田中さんは元気そうです。", "reading": "たなか さん は げんき そう です。", "english": "Tanaka-san looks well."}
+              ]
+            },
+            {
+              "heading": "I heard: plain form + そうです",
+              "explanation": [
+                "After a full plain-form sentence, そうです means \"I heard that\". Say where you heard it with によると.",
+                "Careful: 降りそう (looks like rain) and 降るそう (I heard it'll rain) mean different things."
+              ],
+              "examples": [
+                {"japanese": "明日は雪が降るそうです。", "reading": "あした は ゆき が ふる そう です。", "english": "I heard it'll snow tomorrow."},
+                {"japanese": "ニュースによると、電車が止まったそうです。", "reading": "にゅーす に よる と、 でんしゃ が とまった そう です。", "english": "According to the news, the trains stopped."}
+              ]
+            },
+            {
+              "heading": "It seems: みたい, ようだ, らしい",
+              "explanation": [
+                "• みたい (casual) and ようだ (more formal): it seems, judging from what you notice yourself.",
+                "• らしい: apparently, often from what you've heard. After a noun it can also mean \"typical of\": 男らしい."
+              ],
+              "examples": [
+                {"japanese": "隣の部屋にだれかいるみたいです。", "reading": "となり の へや に だれ か いる みたい です。", "english": "It seems someone is in the next room."},
+                {"japanese": "彼は風邪をひいたようです。", "reading": "かれ は かぜ を ひいた よう です。", "english": "It seems he's caught a cold."},
+                {"japanese": "今日は休みらしいです。", "reading": "きょう は やすみ らしい です。", "english": "Apparently today is a day off."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Looking out the window",
+            "lines": [
+              {"speaker": "Yui", "japanese": "空が暗いですね。雨が降りそうです。", "reading": "そら が くらい です ね。 あめ が ふりそう です。", "english": "The sky's dark. It looks like rain."},
+              {"speaker": "Ken", "japanese": "天気予報によると、夜から雪になるそうですよ。", "reading": "てんき よほう に よる と、 よる から ゆき に なる そう です よ。", "english": "According to the forecast, it'll turn to snow tonight."},
+              {"speaker": "Yui", "japanese": "本当ですか。電車も止まるみたいですね。", "reading": "ほんとう です か。 でんしゃ も とまる みたい です ね。", "english": "Really? It seems the trains might stop too."},
+              {"speaker": "Ken", "japanese": "早く帰ったほうがよさそうですね。", "reading": "はやく かえった ほう が よさそう です ね。", "english": "Looks like we'd better head home early."}
+            ]
+          },
+          "questions": [
+            {"prompt": "このラーメンはおいし＿です。", "hint": "This ramen looks tasty.", "choices": ["そう", "らしい", "みたい", "よう"], "answer": 0,
+             "explanation": "Drop い and add そう for \"looks\"."},
+            {"prompt": "雨が降り＿です。", "hint": "It looks like it's about to rain.", "choices": ["そう", "らしい", "みたい", "よう"], "answer": 0,
+             "explanation": "ます stem + そう: looks like it's about to happen."},
+            {"prompt": "明日は雨が降る＿です。", "hint": "I heard it'll rain tomorrow.", "choices": ["そう", "ながら", "つもり", "こと"], "answer": 0,
+             "explanation": "Plain form + そうです means \"I heard\"."},
+            {"prompt": "How do you say \"looks good\" (from いい)?", "hint": "", "choices": ["よさそう", "いいそう", "いそう", "よそう"], "answer": 0,
+             "explanation": "いい becomes よさそう."},
+            {"prompt": "Which means \"I heard it will rain\"?", "hint": "", "choices": ["雨が降るそうです。", "雨が降りそうです。", "雨が降るつもりです。", "雨が降ったことがあります。"], "answer": 0,
+             "explanation": "降るそう (hearsay) is different from 降りそう (looks like)."}
+          ],
+          "extraQuestions": [
+            {"prompt": "このかばんは高＿ですね。", "hint": "This bag looks expensive.", "choices": ["そう", "らしい", "みたい", "よう"], "answer": 0,
+             "explanation": "Drop い and add そう for \"looks\"."},
+            {"prompt": "今にも雨が降り＿です。", "hint": "It looks like it'll rain any moment.", "choices": ["そう", "らしい", "みたい", "よう"], "answer": 0,
+             "explanation": "ます stem + そう: looks like it's about to happen."},
+            {"prompt": "天気予報によると、明日は晴れる＿です。", "hint": "According to the forecast, it'll be sunny tomorrow.", "choices": ["そう", "ながら", "つもり", "こと"], "answer": 0,
+             "explanation": "Plain form + そうです means \"I heard\"."},
+            {"prompt": "How do you say \"looks fun\" (from 楽しい)?", "hint": "", "choices": ["楽しそう", "楽しいそう", "楽しくそう", "楽しさそう"], "answer": 0,
+             "explanation": "Drop い and add そう."},
+            {"prompt": "Which means \"It seems someone is outside\"?", "hint": "", "choices": ["外にだれかいるみたいです。", "外にだれかいるつもりです。", "外にだれかいたことがあります。", "外にだれかいてください。"], "answer": 0,
+             "explanation": "みたい means \"it seems\"."}
+          ],
+          "writing": [
+            {"prompt": "Say that the cake looks delicious.",
+             "answer": {"japanese": "ケーキがおいしそうです。", "reading": "けーき が おいしそう です。", "english": "The cake looks delicious."}},
+            {"prompt": "Say that you heard the test is tomorrow.",
+             "answer": {"japanese": "テストは明日だそうです。", "reading": "てすと は あした だ そう です。", "english": "I heard the test is tomorrow."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Expressing similarity and hearsay", "url": "https://guidetojapanese.org/learn/grammar/similarity"}
+          ]
+        },
+        {
+          "id": "n4-09",
+          "title": "Describing with sentences, and quoting",
+          "japaneseTitle": "名詞修飾・の・と思う",
+          "buildsOn": [
+            {"lesson": "n5-06", "note": "Uses plain forms from N5 lesson 6"},
+            {"lesson": "n5-02", "note": "Builds on の from N5 lesson 2"}
+          ],
+          "points": [
+            "Describing a noun with a sentence: 昨日買った本",
+            "の and こと: turning an action into a noun (泳ぐのが好き)",
+            "〜と思う: I think",
+            "〜と言う: say that",
+            "〜かどうか: whether or not"
+          ],
+          "sections": [
+            {
+              "heading": "Describing a noun with a sentence",
+              "explanation": [
+                "To say \"the book I bought yesterday\", put a plain-form sentence right before the noun: 昨日買った本. There's no word for \"that\" or \"who\".",
+                "Inside the description, the subject takes が (or の)."
+              ],
+              "examples": [
+                {"japanese": "これは昨日買った本です。", "reading": "これ は きのう かった ほん です。", "english": "This is the book I bought yesterday."},
+                {"japanese": "眼鏡をかけている人が田中さんです。", "reading": "めがね を かけて いる ひと が たなか さん です。", "english": "The person wearing glasses is Tanaka-san."},
+                {"japanese": "母が作った料理はおいしいです。", "reading": "はは が つくった りょうり は おいしい です。", "english": "The food my mom makes is delicious."}
+              ]
+            },
+            {
+              "heading": "の and こと: \"doing X\"",
+              "explanation": [
+                "Plain form + の or こと turns an action into a noun: 泳ぐの, \"swimming\". の is the everyday choice; こと appears in set patterns like 趣味は〜ことです."
+              ],
+              "examples": [
+                {"japanese": "絵を描くのが好きです。", "reading": "え を かく の が すき です。", "english": "I like drawing pictures."},
+                {"japanese": "私の趣味は写真を撮ることです。", "reading": "わたし の しゅみ は しゃしん を とる こと です。", "english": "My hobby is taking photos."}
+              ]
+            },
+            {
+              "heading": "I think, and they said: と",
+              "explanation": [
+                "• Plain form + と思います: I think. Nouns and な adjectives need だ: 雨だと思います.",
+                "• Plain form + と言いました: (someone) said that."
+              ],
+              "examples": [
+                {"japanese": "明日は晴れると思います。", "reading": "あした は はれる と おもいます。", "english": "I think it'll be sunny tomorrow."},
+                {"japanese": "この映画はおもしろいと思います。", "reading": "この えいが は おもしろい と おもいます。", "english": "I think this movie is interesting."},
+                {"japanese": "先生は明日テストがあると言いました。", "reading": "せんせい は あした てすと が ある と いいました。", "english": "The teacher said there's a test tomorrow."}
+              ]
+            },
+            {
+              "heading": "Whether: かどうか",
+              "explanation": [
+                "Plain form + かどうか means \"whether or not\". With a question word, just use か: 駅がどこか, \"where the station is\"."
+              ],
+              "examples": [
+                {"japanese": "明日行けるかどうか、わかりません。", "reading": "あした いける か どう か、 わかりません。", "english": "I don't know whether I can go tomorrow."},
+                {"japanese": "駅がどこか教えてください。", "reading": "えき が どこ か おしえて ください。", "english": "Please tell me where the station is."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "Talking about a friend",
+            "lines": [
+              {"speaker": "Ken", "japanese": "あそこで本を読んでいる人はだれですか。", "reading": "あそこ で ほん を よんで いる ひと は だれ です か。", "english": "Who's the person reading a book over there?"},
+              {"speaker": "Yui", "japanese": "友達のサキです。歌を歌うのがとても上手です。", "reading": "ともだち の さき です。 うた を うたう の が とても じょうず です。", "english": "That's my friend Saki. She's really good at singing."},
+              {"speaker": "Ken", "japanese": "へえ。一緒にカラオケに行きたいと思います。", "reading": "へえ。 いっしょ に からおけ に いきたい と おもいます。", "english": "Huh. I'd like to go to karaoke together sometime."},
+              {"speaker": "Yui", "japanese": "サキも行きたいと言っていましたよ。来られるかどうか聞いてみます。", "reading": "さき も いきたい と いって いました よ。 こられる か どう か きいて みます。", "english": "Saki said she wanted to go too. I'll ask whether she can come."}
+            ]
+          },
+          "questions": [
+            {"prompt": "これは私が＿本です。", "hint": "This is the book I wrote.", "choices": ["書いた", "書いて", "書きます", "書きながら"], "answer": 0,
+             "explanation": "A plain past sentence describes the noun: 私が書いた本."},
+            {"prompt": "泳ぐ＿が好きです。", "hint": "I like swimming.", "choices": ["の", "を", "に", "と"], "answer": 0,
+             "explanation": "の turns 泳ぐ into \"swimming\"."},
+            {"prompt": "明日は雨だ＿思います。", "hint": "I think it'll rain tomorrow.", "choices": ["と", "を", "が", "に"], "answer": 0,
+             "explanation": "The pattern is plain form + と思う."},
+            {"prompt": "行ける＿どうか、わかりません。", "hint": "I don't know whether I can go.", "choices": ["か", "と", "の", "が"], "answer": 0,
+             "explanation": "かどうか means \"whether or not\"."},
+            {"prompt": "Which means \"the person who came yesterday\"?", "hint": "", "choices": ["昨日来た人", "人が昨日来た", "昨日の来た人", "来た昨日人"], "answer": 0,
+             "explanation": "The description goes right before the noun: 昨日来た + 人."}
+          ],
+          "extraQuestions": [
+            {"prompt": "これは友達に＿写真です。", "hint": "This is the photo I got from my friend.", "choices": ["もらった", "もらって", "もらいます", "もらいながら"], "answer": 0,
+             "explanation": "A plain past sentence describes the noun: 友達にもらった写真."},
+            {"prompt": "料理を作る＿が好きです。", "hint": "I like cooking.", "choices": ["の", "を", "に", "と"], "answer": 0,
+             "explanation": "の turns 作る into \"cooking\"."},
+            {"prompt": "この映画はおもしろい＿思います。", "hint": "I think this movie is interesting.", "choices": ["と", "を", "が", "で"], "answer": 0,
+             "explanation": "The pattern is plain form + と思う."},
+            {"prompt": "彼が来るか＿か、わかりません。", "hint": "I don't know whether he'll come.", "choices": ["どう", "なん", "だれ", "いつ"], "answer": 0,
+             "explanation": "かどうか means \"whether or not\"."},
+            {"prompt": "Which means \"the cake my mom made\"?", "hint": "", "choices": ["母が作ったケーキ", "ケーキが母が作った", "母の作るたケーキ", "作った母がケーキ"], "answer": 0,
+             "explanation": "The description goes right before the noun: 母が作った + ケーキ."}
+          ],
+          "writing": [
+            {"prompt": "Say what your hobby is, for example listening to music.",
+             "answer": {"japanese": "私の趣味は音楽を聞くことです。", "reading": "わたし の しゅみ は おんがく を きく こと です。", "english": "My hobby is listening to music."}},
+            {"prompt": "Say that you think Japanese is interesting.",
+             "answer": {"japanese": "日本語はおもしろいと思います。", "reading": "にほんご は おもしろい と おもいます。", "english": "I think Japanese is interesting."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Relative clauses", "url": "https://guidetojapanese.org/learn/grammar/clause"},
+            {"title": "Tae Kim: Defining and describing", "url": "https://guidetojapanese.org/learn/grammar/define"}
+          ]
+        },
+        {
+          "id": "n4-10",
+          "title": "Passive, causative, and polite speech",
+          "japaneseTitle": "受身・使役・敬語",
+          "buildsOn": [
+            {"lesson": "n5-05", "note": "Uses the verb groups from N5 lesson 5"},
+            {"lesson": "n4-03", "note": "Builds on giving and receiving from N4 lesson 3"}
+          ],
+          "points": [
+            "The passive 〜られる: be done to",
+            "The causative 〜させる: make or let someone do",
+            "〜させてください: please let me",
+            "〜ていただけませんか: could you please",
+            "Polite (keigo) verbs for others and for yourself"
+          ],
+          "sections": [
+            {
+              "heading": "The passive: be done to",
+              "explanation": [
+                "• る verbs: change る to られる (the same as the potential). 食べる becomes 食べられる.",
+                "• う verbs: change the last \"u\" sound to an \"a\" sound and add れる. 読む becomes 読まれる, 言う becomes 言われる.",
+                "• する becomes される, and 来る becomes 来られる (read こられる).",
+                "The one who does it takes に. Japanese also uses the passive for things that happen to you and annoy you: 雨に降られた, \"I got rained on\"."
+              ],
+              "examples": [
+                {"japanese": "先生にほめられました。", "reading": "せんせい に ほめられました。", "english": "I was praised by the teacher."},
+                {"japanese": "財布を盗まれました。", "reading": "さいふ を ぬすまれました。", "english": "My wallet was stolen."},
+                {"japanese": "この本は多くの人に読まれています。", "reading": "この ほん は おおく の ひと に よまれて います。", "english": "This book is read by many people."}
+              ]
+            },
+            {
+              "heading": "The causative: make or let",
+              "explanation": [
+                "• る verbs: change る to させる. 食べる becomes 食べさせる.",
+                "• う verbs: change the last \"u\" sound to an \"a\" sound and add せる. 行く becomes 行かせる, 待つ becomes 待たせる.",
+                "• する becomes させる, and 来る becomes 来させる (read こさせる).",
+                "It means \"make\" or \"let\" someone do something; the person takes に. て form + ください asks \"please let me\"."
+              ],
+              "examples": [
+                {"japanese": "母は弟に部屋を掃除させました。", "reading": "はは は おとうと に へや を そうじ させました。", "english": "My mom made my little brother clean his room."},
+                {"japanese": "お待たせしました。", "reading": "おまたせ しました。", "english": "Sorry to keep you waiting."},
+                {"japanese": "私に払わせてください。", "reading": "わたし に はらわせて ください。", "english": "Please let me pay."}
+              ]
+            },
+            {
+              "heading": "Polite requests and keigo",
+              "explanation": [
+                "• て form + いただけませんか: \"could you please...?\", a very polite request.",
+                "• Respectful verbs raise the other person: いらっしゃる (be, go, come), おっしゃる (say), 召し上がる (eat).",
+                "• Humble verbs lower yourself: 参る (go, come), 申す (say), いただく (receive, eat).",
+                "You'll hear these most in shops, offices, and announcements."
+              ],
+              "examples": [
+                {"japanese": "もう一度説明していただけませんか。", "reading": "もう いちど せつめい して いただけません か。", "english": "Could you please explain once more?"},
+                {"japanese": "先生はいらっしゃいますか。", "reading": "せんせい は いらっしゃいます か。", "english": "Is the teacher in?"},
+                {"japanese": "田中と申します。", "reading": "たなか と もうします。", "english": "My name is Tanaka."}
+              ]
+            }
+          ],
+          "conversation": {
+            "situation": "At an office reception desk",
+            "lines": [
+              {"speaker": "Reception", "japanese": "いらっしゃいませ。", "reading": "いらっしゃいませ。", "english": "Welcome."},
+              {"speaker": "Visitor", "japanese": "山田と申します。鈴木さんはいらっしゃいますか。", "reading": "やまだ と もうします。 すずき さん は いらっしゃいます か。", "english": "My name is Yamada. Is Mr. Suzuki in?"},
+              {"speaker": "Reception", "japanese": "少々お待ちください。", "reading": "しょうしょう おまち ください。", "english": "One moment, please."},
+              {"speaker": "Reception", "japanese": "お待たせしました。鈴木はすぐ参ります。", "reading": "おまたせ しました。 すずき は すぐ まいります。", "english": "Sorry to keep you waiting. Suzuki will be right with you."},
+              {"speaker": "Visitor", "japanese": "ありがとうございます。", "reading": "ありがとう ございます。", "english": "Thank you."}
+            ]
+          },
+          "questions": [
+            {"prompt": "What is the passive form of 読む?", "hint": "", "choices": ["読まれる", "読ませる", "読める", "読みられる"], "answer": 0,
+             "explanation": "む becomes ま, then add れる."},
+            {"prompt": "What is the causative form of 食べる?", "hint": "", "choices": ["食べさせる", "食べられる", "食べせる", "食べさる"], "answer": 0,
+             "explanation": "る verbs change る to させる."},
+            {"prompt": "先生＿ほめられました。", "hint": "I was praised by the teacher.", "choices": ["に", "を", "が", "で"], "answer": 0,
+             "explanation": "In the passive, the one who does it takes に."},
+            {"prompt": "私に払わ＿ください。", "hint": "Please let me pay.", "choices": ["せて", "れて", "なくて", "って"], "answer": 0,
+             "explanation": "Causative て form + ください: please let me."},
+            {"prompt": "Talking politely about your own actions, which verb means \"to go\"?", "hint": "", "choices": ["参ります", "いらっしゃいます", "おっしゃいます", "召し上がります"], "answer": 0,
+             "explanation": "参る is the humble \"go\"; いらっしゃる is for other people."}
+          ],
+          "extraQuestions": [
+            {"prompt": "What is the passive form of 言う (to say)?", "hint": "", "choices": ["言われる", "言わせる", "言える", "言いられる"], "answer": 0,
+             "explanation": "う becomes わ, then add れる."},
+            {"prompt": "What is the causative form of 行く?", "hint": "", "choices": ["行かせる", "行かれる", "行ける", "行きさせる"], "answer": 0,
+             "explanation": "く becomes か, then add せる."},
+            {"prompt": "犬＿手をかまれました。", "hint": "I got my hand bitten by a dog.", "choices": ["に", "を", "が", "で"], "answer": 0,
+             "explanation": "In the passive, the one who does it takes に."},
+            {"prompt": "子どもに野菜を食べ＿。", "hint": "I make my children eat vegetables.", "choices": ["させます", "られます", "ています", "たいです"], "answer": 0,
+             "explanation": "The causative させる means \"make someone do\"."},
+            {"prompt": "Talking about someone you respect, which verb means \"to say\"?", "hint": "", "choices": ["おっしゃる", "申す", "参る", "いただく"], "answer": 0,
+             "explanation": "おっしゃる raises the other person; 申す is the humble one for yourself."}
+          ],
+          "writing": [
+            {"prompt": "Ask very politely: could you write it down for me?",
+             "answer": {"japanese": "書いていただけませんか。", "reading": "かいて いただけません か。", "english": "Could you please write it down?"}},
+            {"prompt": "Introduce yourself humbly as Alex.",
+             "answer": {"japanese": "アレックスと申します。", "reading": "あれっくす と もうします。", "english": "My name is Alex."}}
+          ],
+          "links": [
+            {"title": "Tae Kim: Causative and passive verbs", "url": "https://guidetojapanese.org/learn/grammar/causepass"},
+            {"title": "Tae Kim: Honorific and humble forms", "url": "https://guidetojapanese.org/learn/grammar/honorific"}
+          ]
+        }
+      ]
+    }
+  ],
+  "beyond": [
+    {"title": "N3 grammar: every point, with examples (JLPT Sensei)", "url": "https://jlptsensei.com/jlpt-n3-grammar-list/"},
+    {"title": "N2 grammar: every point, with examples (JLPT Sensei)", "url": "https://jlptsensei.com/jlpt-n2-grammar-list/"},
+    {"title": "N1 grammar: every point, with examples (JLPT Sensei)", "url": "https://jlptsensei.com/jlpt-n1-grammar-list/"}
+  ],
+  "resources": [
+    {"title": "Tae Kim's Guide to Learning Japanese", "url": "https://guidetojapanese.org/learn/grammar",
+     "description": "A free, complete grammar guide from the very basics to advanced Japanese."},
+    {"title": "Tofugu: Japanese grammar", "url": "https://www.tofugu.com/japanese-grammar/",
+     "description": "Friendly, detailed articles on particles and grammar points."},
+    {"title": "NHK: Easy Japanese", "url": "https://www.nhk.or.jp/lesson/en/",
+     "description": "A free audio course for beginners from Japan's public broadcaster."},
+    {"title": "JLPT Sensei: N5 and N4 grammar", "url": "https://jlptsensei.com/jlpt-n4-grammar-list/",
+     "description": "Lists of every grammar point for each JLPT level, with example sentences."},
+    {"title": "Imabi", "url": "https://imabi.org/",
+     "description": "Very thorough lessons, best once you know the basics."}
+  ]
+}

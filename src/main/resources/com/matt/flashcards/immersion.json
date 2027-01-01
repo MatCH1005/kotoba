@@ -1,0 +1,179 @@
+[
+  {
+    "name": "NHK News Web Easy",
+    "type": "READING",
+    "level": "EASY",
+    "description": "Real news stories rewritten in simple Japanese, with furigana and audio.",
+    "descriptionZh": "用簡單日文改寫的真實新聞，附假名標音和語音。",
+    "url": "https://news.web.nhk/news/easy/",
+    "thumbnail": "nhk-easy.png"
+  },
+  {
+    "name": "Free Tadoku Books",
+    "type": "READING",
+    "level": "BEGINNER",
+    "description": "Very short illustrated readers, starting from level 0 for complete beginners.",
+    "descriptionZh": "非常短的圖畫讀本，從給完全初學者的第 0 級開始。",
+    "url": "https://tadoku.org/japanese/en/free-books-en/",
+    "thumbnail": "tadoku.png"
+  },
+  {
+    "name": "Watanoc",
+    "type": "READING",
+    "level": "BEGINNER",
+    "description": "A free web magazine written in easy Japanese about life and culture in Japan.",
+    "descriptionZh": "用簡單日文寫的免費網路雜誌，介紹日本的生活和文化。",
+    "url": "https://watanoc.com/",
+    "thumbnail": "watanoc.png"
+  },
+  {
+    "name": "MATCHA (easy Japanese)",
+    "type": "READING",
+    "level": "EASY",
+    "description": "Travel and culture articles about Japan, written in easy Japanese.",
+    "descriptionZh": "介紹日本旅遊和文化的文章，用簡單日文寫成。",
+    "url": "https://matcha-jp.com/easy",
+    "thumbnail": "matcha.png"
+  },
+  {
+    "name": "Fukumusume fairy tales 福娘童話集",
+    "type": "READING",
+    "level": "EASY",
+    "description": "Japanese folk and fairy tales written for children.",
+    "descriptionZh": "寫給小朋友的日本民間故事和童話。",
+    "url": "https://hukumusume.com/douwa/",
+    "thumbnail": "fukumusume.png"
+  },
+  {
+    "name": "Nihongo con Teppei",
+    "type": "LISTENING",
+    "level": "BEGINNER",
+    "description": "A podcast for beginners: short episodes in slow, natural Japanese.",
+    "descriptionZh": "給初學者的 Podcast：每集很短，用緩慢、自然的日文說話。",
+    "url": "https://nihongoconteppei.com/",
+    "thumbnail": "teppei.png",
+    "feed": "https://nihongoconteppei.com/feed/podcast"
+  },
+  {
+    "name": "NHK Easy Japanese",
+    "type": "LISTENING",
+    "level": "BEGINNER",
+    "description": "Short audio lessons that follow a story, from NHK World.",
+    "descriptionZh": "NHK World 的短篇語音課程，跟著一個故事學習。",
+    "url": "https://www3.nhk.or.jp/nhkworld/lesson/en/",
+    "thumbnail": "nhk-lessons.png"
+  },
+  {
+    "name": "Erin's Challenge!",
+    "type": "WATCHING",
+    "level": "BEGINNER",
+    "description": "Videos of a student's everyday life in Japan, from the Japan Foundation.",
+    "descriptionZh": "日本國際交流基金的影片，記錄一個學生在日本的日常生活。",
+    "url": "https://www.erin.jpf.go.jp/en/",
+    "thumbnail": "erin.png"
+  },
+  {
+    "name": "Natural Japanese",
+    "type": "WATCHING",
+    "level": "BEGINNER",
+    "description": "Videos in simple Japanese for learners, made to be understood without English.",
+    "descriptionZh": "給學習者的簡單日文影片，不靠英文也能聽懂。",
+    "url": "https://nijapanese.com/",
+    "thumbnail": "natural-japanese.png",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXo8kuCtqLjL1EH6m4FJJNA"
+  },
+  {
+    "name": "YUYU NIHONGO",
+    "type": "WATCHING",
+    "level": "EASY",
+    "description": "A YouTube channel for learners, in clear, easy-to-follow Japanese.",
+    "descriptionZh": "給學習者的 YouTube 頻道，日文清楚又好懂。",
+    "url": "https://www.youtube.com/@yuyunihongo",
+    "thumbnail": "yuyu.png",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCyQwSS6m2mVB0-H2FOFJtw"
+  },
+  {
+    "name": "Japanese with Shun",
+    "type": "WATCHING",
+    "level": "EASY",
+    "description": "A YouTube channel for learners about Japanese and life in Japan.",
+    "descriptionZh": "給學習者的 YouTube 頻道，介紹日文和日本的生活。",
+    "url": "https://www.youtube.com/@JapanesewithShun",
+    "thumbnail": "shun.png",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCu6sZrHyl4hSS2PvlUo2XZA"
+  },
+  {
+    "name": "Onomappu",
+    "type": "WATCHING",
+    "level": "INTERMEDIATE",
+    "description": "A YouTube channel about natural, everyday Japanese.",
+    "descriptionZh": "介紹自然、日常日文的 YouTube 頻道。",
+    "url": "https://www.youtube.com/@Onomappu",
+    "thumbnail": "onomappu.png",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLuymDHiOySsAQ9Nc-4NoEQ"
+  },
+  {
+    "name": "Nihongo no Mori 日本語の森",
+    "type": "WATCHING",
+    "level": "INTERMEDIATE",
+    "description": "A YouTube channel with Japanese lessons taught in Japanese.",
+    "descriptionZh": "用日文教日文的 YouTube 頻道。",
+    "url": "https://www.youtube.com/@nihongonomori2013",
+    "thumbnail": "nihongo-no-mori.png",
+    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVx6RFaEAg46xfAsD2zz16w"
+  },
+  {
+    "name": "さんぽ (Sanpo) – Azumi Inoue",
+    "type": "SONGS",
+    "level": "BEGINNER",
+    "description": "The My Neighbor Totoro theme: short, repeated lines, with romaji on screen.",
+    "descriptionZh": "《龍貓》的主題曲：句子短又重複，畫面上有羅馬拼音。",
+    "url": "https://www.youtube.com/watch?v=VO7Tu_osmSA",
+    "thumbnail": "sanpo.png"
+  },
+  {
+    "name": "上を向いて歩こう – Kyu Sakamoto",
+    "type": "SONGS",
+    "level": "BEGINNER",
+    "description": "A slow, classic song with clear singing and simple words that repeat.",
+    "descriptionZh": "一首慢的經典老歌，唱得清楚，簡單的詞一再重複。",
+    "url": "https://www.youtube.com/watch?v=lAbInOKklN8",
+    "thumbnail": "ue-wo-muite.png"
+  },
+  {
+    "name": "パプリカ (Paprika) – Kenshi Yonezu",
+    "type": "SONGS",
+    "level": "EASY",
+    "description": "A kids' song Yonezu wrote for Foorin, sung by him here, with easy, everyday lyrics.",
+    "descriptionZh": "米津玄師為 Foorin 寫的兒歌，這裡由他自己演唱，歌詞是簡單的日常用語。",
+    "url": "https://www.youtube.com/watch?v=s582L3gujnw",
+    "thumbnail": "paprika.png"
+  },
+  {
+    "name": "恋 (Koi) – Gen Hoshino",
+    "type": "SONGS",
+    "level": "EASY",
+    "description": "Upbeat J-pop with a catchy chorus and mostly common words.",
+    "descriptionZh": "輕快的 J-pop，副歌很好記，歌詞大多是常用字。",
+    "url": "https://www.youtube.com/watch?v=jhOVibLEDhA",
+    "thumbnail": "koi.png"
+  },
+  {
+    "name": "Lemon – Kenshi Yonezu",
+    "type": "SONGS",
+    "level": "INTERMEDIATE",
+    "description": "A slow ballad, but with poetic lyrics and harder kanji.",
+    "descriptionZh": "一首慢歌，但歌詞富有詩意，漢字也比較難。",
+    "url": "https://www.youtube.com/watch?v=SX_ViT4Ra7k",
+    "thumbnail": "lemon.png"
+  },
+  {
+    "name": "夜に駆ける (Yoru ni Kakeru) – YOASOBI",
+    "type": "SONGS",
+    "level": "INTERMEDIATE",
+    "description": "Very fast lyrics full of feelings and imagery.",
+    "descriptionZh": "歌詞非常快，充滿情感和意象。",
+    "url": "https://www.youtube.com/watch?v=x8VYWazR5mE",
+    "thumbnail": "yoru-ni-kakeru.png"
+  }
+]

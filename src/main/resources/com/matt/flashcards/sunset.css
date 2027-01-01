@@ -1,0 +1,47 @@
+/*
+ * Sunset theme: loaded after app.css, it only changes the named colors, so every page follows.
+ * A warm persimmon orange on cream.
+ * Text, warnings, and right and wrong answers keep app.css's colors so they stay easy to read.
+ */
+.root {
+    -page: #faf6f1;
+    -base: #f3ebe2;
+    -surface-sunken: #f6efe7;
+    -hover: #f8f2eb;
+    -pressed: #efe4d8;
+    -row-hover: #fbf7f2;
+    -tile-hover: #f7e6d5;
+    -sidebar-hover: #f1e6da;
+    -tag-gray: #f5eee6;
+    -control-border: #e1d3c4;
+    -strong-border: #d3c0ad;
+    -border: #eee3d7;
+    -divider: #efe4d9;
+    -row-border: #f1e8de;
+    -list-divider: #f3ece4;
+    -menu-border: #e9dccf;
+    -track: #f0e4d7;
+    -accent: #c27a45;
+    -focus: #e6bf9f;
+    -primary: #bb6f3a;
+    -primary-hover: #a76131;
+    -accent-text: #985427;
+    -accent-text-strong: #84471f;
+    -selected: #f9ece0;
+    -selected-strong: #f4dfcc;
+    -row-selected: #f9ede2;
+    -row-selected-edge: #cf8d5c;
+    -tag-blue: #f8e9dc;
+    -tag-blue-strong: #efd3bb;
+    -tag-blue-text: #8f552c;
+    -progress: #c8834f;
+    -mastered: #a6602f;
+    -learning: #e8c09f;
+    -chart: #ecc9aa;
+    /* The usual amber for words that need attention is too close to this orange, so Sunset uses a
+       soft clay red instead, to keep Struggling apart from Learning. */
+    -struggling: #c76b5c;
+    -warn-bg: #f5e0dc;
+    -warn-text: #964235;
+    -warn-text-strong: #7c3428;
+}

@@ -1,0 +1,23 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+node_modules/
+dist/
+.env
+xcuserdata/
+DerivedData/
+__pycache__/
+.venv/
+
+# Anki decks are often over 100 MB (with audio), more than GitHub accepts, so they stay on this laptop.
+/sample imports/*.apkg
+
+# Kept out of Git: local instructions for Claude, and any file with secrets.
+/CLAUDE.md
+.env.*

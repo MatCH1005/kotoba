@@ -1,0 +1,41 @@
+/*
+ * Matcha theme: loaded after app.css, it only changes the named colors, so every page follows.
+ * A calm green-tea green on soft white.
+ * Text, warnings, and right and wrong answers keep app.css's colors so they stay easy to read.
+ */
+.root {
+    -page: #f4f7f2;
+    -base: #e9efe6;
+    -surface-sunken: #edf2ea;
+    -hover: #f1f5ee;
+    -pressed: #e3ebdf;
+    -row-hover: #f5f8f3;
+    -tile-hover: #e4eedf;
+    -sidebar-hover: #e3ebdf;
+    -tag-gray: #edf2ea;
+    -control-border: #cfdacb;
+    -strong-border: #bccbb7;
+    -border: #dfe7dc;
+    -divider: #e0e8dd;
+    -row-border: #e6ece3;
+    -list-divider: #ebf0e8;
+    -menu-border: #d8e1d4;
+    -track: #e0e8dc;
+    -accent: #5f8a5a;
+    -focus: #a9c4a3;
+    -primary: #567f52;
+    -primary-hover: #4a7046;
+    -accent-text: #3f663b;
+    -accent-text-strong: #345830;
+    -selected: #e8f0e5;
+    -selected-strong: #dde9d9;
+    -row-selected: #e9f1e6;
+    -row-selected-edge: #77a071;
+    -tag-blue: #e5efe2;
+    -tag-blue-strong: #cfe0ca;
+    -tag-blue-text: #4a6e45;
+    -progress: #6d9867;
+    -mastered: #4e7a49;
+    -learning: #b3cdad;
+    -chart: #bfd6ba;
+}

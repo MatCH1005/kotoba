@@ -1,0 +1,71 @@
+/*
+ * Dark mode: loaded after app.css, it only changes the named colors, so every page follows. Three
+ * clearly separate grays (page, cards, buttons) and the same slate blue accent, lightened and kept
+ * for things that are chosen or in progress; amber and red stay muted.
+ */
+.root {
+    -page: #14171c;
+    -surface: #232830;
+    -button: #313844;
+    -base: #2c323b;
+    -surface-sunken: #1b1f25;
+    -hover: #3d4553;
+    -pressed: #48515f;
+    -row-hover: #2d333d;
+    -tile-hover: #2f3743;
+    -sidebar-hover: #2a3039;
+    -tag-gray: #3a414c;
+    -control-border: #555f6f;
+    -strong-border: #667080;
+    -border: #3a414d;
+    -divider: #363d48;
+    -row-border: #3a414d;
+    -list-divider: #2f3540;
+    -menu-border: #444c59;
+    -track: #3e4551;
+    -text: #e8ebef;
+    -text-2: #cfd4dc;
+    -text-3: #bcc2cc;
+    -text-faint: #b0b7c2;
+    -text-fainter: #959daa;
+    -accent: #86a6d4;
+    -focus: #7193c4;
+    -primary: #4f74aa;
+    -primary-hover: #5e83ba;
+    -accent-text: #b4cbec;
+    -accent-text-strong: #c4d6f1;
+    -selected: #2c4060;
+    -selected-strong: #33496c;
+    -row-selected: #2b3c55;
+    -row-selected-edge: #86a6d4;
+    -tag-blue: #2c4466;
+    -tag-blue-strong: #3b5a88;
+    -tag-blue-text: #c4d6f1;
+    -progress: #8fb0e0;
+    -mastered: #9dbbe6;
+    -learning: #5b7aa8;
+    -chart: #6d8cba;
+    -struggling: #d3a465;
+    -warn-bg: #43382a;
+    -warn-text: #e6c498;
+    -warn-text-strong: #eccfa8;
+    -danger: #a65d55;
+    -danger-hover: #b56a62;
+    -error-text: #eba39b;
+    -wrong-text: #efb0a8;
+    -wrong-bg: #45302d;
+    -wrong-border: #985e57;
+    -confirm-bg: #3e2e2b;
+    -confirm-border: #74504b;
+    -success-text: #98d6a8;
+    -right-bg: #283f2f;
+    -right-border: #57896a;
+    -right-text: #addfba;
+
+    -fx-control-inner-background: -surface;
+}
+
+/* JavaFX darkens the hint text in empty boxes from the box's color, which hides it on dark gray. */
+.text-input {
+    -fx-prompt-text-fill: -text-fainter;
+}

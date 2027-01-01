@@ -1,0 +1,41 @@
+/*
+ * Lavender theme: loaded after app.css, it only changes the named colors, so every page follows.
+ * A quiet violet on soft white.
+ * Text, warnings, and right and wrong answers keep app.css's colors so they stay easy to read.
+ */
+.root {
+    -page: #f7f6fa;
+    -base: #eeebf4;
+    -surface-sunken: #f1eff6;
+    -hover: #f5f3f9;
+    -pressed: #e8e4f0;
+    -row-hover: #f8f7fb;
+    -tile-hover: #ebe6f5;
+    -sidebar-hover: #e9e5f1;
+    -tag-gray: #f1eff6;
+    -control-border: #d8d2e3;
+    -strong-border: #c7bfd6;
+    -border: #e5e1ee;
+    -divider: #e6e2ee;
+    -row-border: #ebe8f2;
+    -list-divider: #efedf5;
+    -menu-border: #dfdaea;
+    -track: #e6e2ef;
+    -accent: #8270b0;
+    -focus: #bfb3dc;
+    -primary: #7966a9;
+    -primary-hover: #6a5899;
+    -accent-text: #5e4c90;
+    -accent-text-strong: #503f7f;
+    -selected: #eeeaf7;
+    -selected-strong: #e4ddf2;
+    -row-selected: #efebf8;
+    -row-selected-edge: #9585c0;
+    -tag-blue: #ece7f7;
+    -tag-blue-strong: #d9cfee;
+    -tag-blue-text: #5f4f8c;
+    -progress: #8a79bb;
+    -mastered: #6a5899;
+    -learning: #c7bde3;
+    -chart: #d0c7e8;
+}
